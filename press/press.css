@@ -1,0 +1,75 @@
+.press-wrap { max-width: 1080px; }
+.press-header, .press-footer { border-block: 1px solid var(--line); }
+.press-header-inner, .press-footer .wrap {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px 24px;
+  min-height: 66px;
+}
+.press-intro {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, .85fr);
+  align-items: center;
+  gap: 32px;
+  padding-block: clamp(36px, 7vw, 82px);
+}
+.press-intro h1 {
+  font-size: clamp(3.1rem, 7.3vw, 6rem);
+  line-height: .9;
+  font-weight: 900;
+  text-wrap: balance;
+}
+.press-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px 21px;
+  margin: 22px 0 16px;
+}
+.press-meta { margin: 0; color: var(--muted); font-size: .9rem; }
+.press-hero-image {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+.press-details {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+.press-panel {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: clamp(18px, 3vw, 30px);
+}
+.press-details h2, .press-preview h2, .press-contact h2 {
+  font-size: clamp(2rem, 4vw, 2.8rem);
+  line-height: 1;
+}
+.press-facts {
+  display: grid;
+  grid-template-columns: minmax(90px, max-content) minmax(0, 1fr);
+  gap: 10px 18px;
+  margin: 0;
+}
+.press-facts dt { font-weight: 700; }
+.press-facts dd { margin: 0; }
+.press-contents { padding-left: 1.2em; }
+.press-contents li { margin-bottom: .45em; }
+.press-preview, .press-contact { max-width: 70ch; padding-block: 28px 8px; }
+.press-contact { padding-bottom: 30px; }
+.press-footer { font-size: .9rem; }
+@media (max-width: 760px) {
+  .press-intro, .press-details { grid-template-columns: minmax(0, 1fr); }
+  .press-intro { gap: 22px; }
+  .press-hero-image { aspect-ratio: 16 / 9; }
+}
+@media (max-width: 360px) {
+  .press-facts { grid-template-columns: minmax(0, 1fr); gap: 3px; }
+  .press-facts dd + dt { margin-top: 8px; }
+}
