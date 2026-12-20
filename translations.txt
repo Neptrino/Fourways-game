@@ -1,0 +1,1474 @@
+# Fourways website translations: tools/website_i18n.py extract / build (docs/WEBSITE.md).
+# The English text of website/index.html, then each language. Keep the HTML tags as they are.
+
+> Build a transport empire in Fourways for Windows and Mac. Connect towns by road, rail, sea and air from 1950 onwards.
+es: Crea un imperio del transporte en Fourways para Windows y Mac. Conecta ciudades por carretera, ferrocarril, mar y aire desde 1950.
+ca: Crea un imperi del transport a Fourways per a Windows i Mac. Connecta ciutats per carretera, ferrocarril, mar i aire des del 1950.
+fr: Bâtis un empire du transport dans Fourways sur Windows et Mac. Dès 1950, relie les villes par la route, le rail, la mer et les airs.
+de: Baue in Fourways für Windows und Mac ein Transportimperium auf. Verbinde ab 1950 Städte auf der Straße, auf der Schiene, zu Wasser und in der Luft.
+it: Crea un impero dei trasporti in Fourways per Windows e Mac. Dal 1950 collega le città su strada, su rotaia, per mare e per aria.
+pt: Crie um império dos transportes em Fourways para Windows e Mac. A partir de 1950, conecte cidades por rodovias, ferrovias, mar e ar.
+
+> Fourways – Transport Tycoon Game for PC and Mac
+es: Fourways – Juego de gestión de transportes para PC y Mac
+ca: Fourways – Joc de gestió de transports per a PC i Mac
+fr: Fourways – Jeu de gestion de transport sur PC et Mac
+de: Fourways – Verkehrs-Wirtschaftssimulation für PC und Mac
+it: Fourways – Gioco gestionale di trasporti per PC e Mac
+pt: Fourways – Jogo tycoon de transporte para PC e Mac
+
+> Start with one route in 1950. Build a transport empire by road, rail, sea and air as the towns you connect grow into cities.
+es: Empieza con una ruta en 1950. Crea un imperio del transporte por carretera, ferrocarril, mar y aire mientras los pueblos que conectas se convierten en ciudades.
+ca: Comença amb una ruta el 1950. Crea un imperi del transport per carretera, ferrocarril, mar i aire mentre els pobles que connectes es converteixen en ciutats.
+fr: Commence avec une ligne en 1950. Bâtis un empire du transport sur terre, en mer et dans les airs à mesure que les villages que tu relies deviennent des villes.
+de: Starte 1950 mit einer einzigen Linie. Baue mit Bussen, Zügen, Schiffen und Flugzeugen ein Transportimperium auf und sieh zu, wie aus Dörfern Städte werden.
+it: Parti da una sola linea nel 1950. Crea un impero dei trasporti su strada, su rotaia, per mare e per aria e guarda i paesi che colleghi diventare città.
+pt: Comece com uma única rota em 1950. Crie um império dos transportes por rodovias, ferrovias, mar e ar e veja as vilas que você conecta virarem cidades.
+
+> Sections
+es: Secciones
+ca: Seccions
+fr: Sections
+de: Abschnitte
+it: Sezioni
+pt: Seções
+
+> Language
+es: Idioma
+ca: Idioma
+fr: Langue
+de: Sprache
+it: Lingua
+pt: Idioma
+
+> Scroll down
+es: Desplázate hacia abajo
+ca: Desplaça't cap avall
+fr: Faire défiler vers le bas
+de: Nach unten scrollen
+it: Scorri in basso
+pt: Rolar para baixo
+
+> At a glance
+es: De un vistazo
+ca: D'un cop d'ull
+fr: En bref
+de: Auf einen Blick
+it: In breve
+pt: Em resumo
+
+> Play the Fourways trailer
+es: Reproducir el tráiler de Fourways
+ca: Reprodueix el tràiler de Fourways
+fr: Lire la bande-annonce de Fourways
+de: Fourways-Trailer abspielen
+it: Riproduci il trailer di Fourways
+pt: Reproduzir o trailer de Fourways
+
+> A steam train crosses a stone viaduct at sunrise
+es: Un tren de vapor cruza un viaducto de piedra al amanecer
+ca: Un tren de vapor travessa un viaducte de pedra a trenc d’alba
+fr: Un train à vapeur traverse un viaduc en pierre au lever du soleil
+de: Ein Dampfzug überquert bei Sonnenaufgang ein steinernes Viadukt
+it: Un treno a vapore attraversa un viadotto di pietra all’alba
+pt: Um trem a vapor cruza um viaduto de pedra ao amanhecer
+
+> Gameplay clip
+es: Vídeo del juego
+ca: Vídeo d'una partida
+fr: Extrait de jeu
+de: Spielszene
+it: Video di gioco
+pt: Trecho do jogo
+
+> Full screen
+es: Pantalla completa
+ca: Pantalla completa
+fr: Plein écran
+de: Vollbild
+it: Schermo intero
+pt: Tela cheia
+
+> Pause
+es: Pausa
+ca: Pausa
+fr: Pause
+de: Pause
+it: Pausa
+pt: Pausar
+
+> Steps
+es: Pasos
+ca: Passos
+fr: Étapes
+de: Schritte
+it: Passaggi
+pt: Passos
+
+> In numbers
+es: En cifras
+ca: En xifres
+fr: En chiffres
+de: In Zahlen
+it: In cifre
+pt: Em números
+
+> The town on a summer day
+es: La ciudad en un día de verano
+ca: La ciutat en un dia d'estiu
+fr: La ville un jour d'été
+de: Die Stadt an einem Sommertag
+it: La città in una giornata d'estate
+pt: A cidade num dia de verão
+
+> Time and weather
+es: Hora y tiempo
+ca: L'hora i el temps
+fr: Heure et météo
+de: Zeit und Wetter
+it: Ora e meteo
+pt: Hora e clima
+
+> The town from afternoon into night, windows and street lights coming on
+es: La ciudad de la tarde a la noche, con las ventanas y las farolas encendiéndose
+ca: La ciutat de la tarda a la nit, amb les finestres i els fanals que s'encenen
+fr: La ville de l'après-midi à la nuit, fenêtres et réverbères qui s'allument
+de: Die Stadt vom Nachmittag bis in die Nacht, Fenster und Straßenlaternen gehen an
+it: La città dal pomeriggio alla notte, con le finestre e i lampioni che si accendono
+pt: A cidade da tarde para a noite, com janelas e postes se acendendo
+
+> The town at night, street lights and lit windows
+es: La ciudad de noche, con farolas y ventanas iluminadas
+ca: La ciutat de nit, amb fanals i finestres il·luminades
+fr: La ville la nuit, réverbères et fenêtres éclairées
+de: Die Stadt bei Nacht, Straßenlaternen und erleuchtete Fenster
+it: La città di notte, con i lampioni e le finestre illuminate
+pt: A cidade à noite, com postes e janelas acesas
+
+> The town in autumn, trees turning orange
+es: La ciudad en otoño, con los árboles volviéndose naranjas
+ca: La ciutat a la tardor, amb els arbres que es tornen taronja
+fr: La ville en automne, les arbres virent à l'orange
+de: Die Stadt im Herbst, die Bäume färben sich orange
+it: La città in autunno, con gli alberi che diventano arancioni
+pt: A cidade no outono, com as árvores ficando cor de laranja
+
+> The town in winter, bare trees and pale ground
+es: La ciudad en invierno, con los árboles desnudos y el suelo pálido
+ca: La ciutat a l'hivern, amb els arbres nus i el terra pàl·lid
+fr: La ville en hiver, arbres nus et sol pâle
+de: Die Stadt im Winter, kahle Bäume und blasser Boden
+it: La città in inverno, con gli alberi spogli e il terreno chiaro
+pt: A cidade no inverno, com árvores sem folhas e o chão claro
+
+> The town in morning mist
+es: La ciudad con niebla matinal
+ca: La ciutat amb la boira del matí
+fr: La ville dans la brume matinale
+de: Die Stadt im Morgennebel
+it: La città nella nebbia mattutina
+pt: A cidade na neblina da manhã
+
+> A rainbow over the town after the rain
+es: Un arcoíris sobre la ciudad tras la lluvia
+ca: Un arc de Sant Martí sobre la ciutat després de la pluja
+fr: Un arc-en-ciel sur la ville après la pluie
+de: Ein Regenbogen über der Stadt nach dem Regen
+it: Un arcobaleno sulla città dopo la pioggia
+pt: Um arco-íris sobre a cidade depois da chuva
+
+> The town under a storm, rain sweeping over the streets
+es: La ciudad bajo una tormenta, con la lluvia barriendo las calles
+ca: La ciutat sota una tempesta, amb la pluja que escombra els carrers
+fr: La ville sous l'orage, la pluie balaie les rues
+de: Die Stadt im Sturm, Regen fegt über die Straßen
+it: La città sotto un temporale, con la pioggia che spazza le strade
+pt: A cidade sob uma tempestade, com a chuva varrendo as ruas
+
+> Enlarge picture
+es: Ampliar imagen
+ca: Amplia la imatge
+fr: Agrandir l'image
+de: Bild vergrößern
+it: Ingrandisci l'immagine
+pt: Ampliar imagem
+
+> A bus and a passenger train meeting at Westbridge Central at dusk
+es: Un autobús y un tren de pasajeros coinciden en Westbridge Central al anochecer
+ca: Un autobús i un tren de passatgers coincideixen a Westbridge Central al capvespre
+fr: Un bus et un train de voyageurs se retrouvent à Westbridge Central au crépuscule
+de: Ein Bus und ein Personenzug treffen in der Dämmerung am Bahnhof Westbridge Central zusammen
+it: Un autobus e un treno passeggeri si incontrano a Westbridge Central al crepuscolo
+pt: Um ônibus e um trem de passageiros se encontram na estação Westbridge Central ao anoitecer
+
+> A stone viaduct, a steel arch and a red suspension bridge crossing a river
+es: Un viaducto de piedra, un arco de acero y un puente colgante rojo sobre un río
+ca: Un viaducte de pedra, un arc d'acer i un pont penjant vermell que creuen un riu
+fr: Un viaduc en pierre, une arche en acier et un pont suspendu rouge qui franchissent une rivière
+de: Ein Steinviadukt, ein Stahlbogen und eine rote Hängebrücke über einem Fluss
+it: Un viadotto in pietra, un arco in acciaio e un ponte sospeso rosso che attraversano un fiume
+pt: Um viaduto de pedra, um arco de aço e uma ponte pênsil vermelha atravessando um rio
+
+> A freight train loading grain beside a red barn, silos and a greenhouse
+es: Un tren de mercancías carga grano junto a un granero rojo, unos silos y un invernadero
+ca: Un tren de mercaderies carrega gra al costat d’un graner vermell, unes sitges i un hivernacle
+fr: Un train de marchandises charge du grain près d’une grange rouge, de silos et d’une serre
+de: Ein Güterzug lädt Getreide neben einer roten Scheune, Silos und einem Gewächshaus
+it: Un treno merci carica cereali accanto a un fienile rosso, ai silos e a una serra
+pt: Um trem de carga recebe grãos ao lado de um celeiro vermelho, de silos e de uma estufa
+
+> Twenty years in Glenmouth as new streets and apartment blocks spread beyond the old town
+es: Veinte años en Glenmouth, donde las calles y los bloques de pisos se extienden más allá del casco antiguo
+ca: Vint anys a Glenmouth, on els nous carrers i blocs de pisos s’estenen més enllà del nucli antic
+fr: En vingt ans, les rues et les immeubles de Glenmouth s’étendent au-delà du centre historique
+de: In zwanzig Jahren entstehen rund um die Altstadt von Glenmouth neue Straßen und Wohnblocks
+it: In vent’anni le strade e i condomini di Glenmouth si estendono oltre il centro storico
+pt: Em vinte anos, novas ruas e prédios residenciais se espalham para além do centro histórico de Glenmouth
+
+> A ship carrying containers beside a dock crane and a freight train
+es: Un portacontenedores junto a una grúa del muelle y un tren de mercancías
+ca: Un portacontenidors al costat d’una grua del moll i d’un tren de mercaderies
+fr: Un porte-conteneurs près d’une grue de quai et d’un train de marchandises
+de: Ein Containerschiff neben einem Hafenkran und einem Güterzug
+it: Una nave portacontainer accanto a una gru sul molo e a un treno merci
+pt: Um navio porta-contêineres ao lado de um guindaste no cais e de um trem de carga
+
+> The game's interface: top bar, toolbar, minimap and station labels over the town
+es: La interfaz del juego: barra superior, barra de herramientas, minimapa y nombres de estaciones sobre la ciudad
+ca: La interfície del joc: barra superior, barra d'eines, minimapa i noms de les estacions sobre la ciutat
+fr: L'interface du jeu : barre du haut, barre d'outils, mini-carte et noms des stations au-dessus de la ville
+de: Die Oberfläche des Spiels: obere Leiste, Werkzeugleiste, Minikarte und Stationsnamen über der Stadt
+it: L'interfaccia del gioco: barra in alto, barra degli strumenti, minimappa ed etichette delle stazioni sopra la città
+pt: A interface do jogo: barra superior, barra de ferramentas, minimapa e nomes das estações sobre a cidade
+
+> An articulated bus turning past a street market and a queue of passengers
+es: Un autobús articulado gira junto a un mercadillo y una cola de pasajeros
+ca: Un autobús articulat gira al costat d’un mercat al carrer i d’una cua de passatgers
+fr: Un bus articulé tourne près d’un marché et d’une file de voyageurs
+de: Ein Gelenkbus biegt an einem Wochenmarkt und wartenden Fahrgästen vorbei ab
+it: Un autobus snodato svolta accanto a un mercato e a una fila di passeggeri
+pt: Um ônibus articulado faz uma curva ao lado de uma feira e de uma fila de passageiros
+
+> Kinds of vehicle
+es: Tipos de vehículo
+ca: Tipus de vehicle
+fr: Types de véhicules
+de: Fahrzeugarten
+it: Tipi di veicolo
+pt: Tipos de veículo
+
+> Close
+es: Cerrar
+ca: Tanca
+fr: Fermer
+de: Schließen
+it: Chiudi
+pt: Fechar
+
+> Rotate left
+es: Girar a la izquierda
+ca: Gira a l’esquerra
+fr: Tourner à gauche
+de: Nach links drehen
+it: Ruota a sinistra
+pt: Girar para a esquerda
+
+> Rotate right
+es: Girar a la derecha
+ca: Gira a la dreta
+fr: Tourner à droite
+de: Nach rechts drehen
+it: Ruota a destra
+pt: Girar para a direita
+
+> Picture
+es: Imagen
+ca: Imatge
+fr: Image
+de: Bild
+it: Immagine
+pt: Imagem
+
+> How it plays
+es: Cómo se juega
+ca: Com es juga
+fr: Le principe
+de: So spielt es sich
+it: Come si gioca
+pt: Como se joga
+
+> The world
+es: El mundo
+ca: El món
+fr: Le monde
+de: Die Welt
+it: Il mondo
+pt: O mundo
+
+> Features
+es: Características
+ca: Característiques
+fr: Fonctionnalités
+de: Features
+it: Caratteristiche
+pt: Recursos
+
+> The fleet
+es: La flota
+ca: La flota
+fr: La flotte
+de: Die Flotte
+it: La flotta
+pt: A frota
+
+> Eras
+es: Eras
+ca: Eres
+fr: Ères
+de: Ären
+it: Ere
+pt: Eras
+
+> Player's guide
+es: Guía del jugador
+ca: Guia del joc
+fr: Guide du joueur
+de: Spielanleitung
+it: Guida del gioco
+pt: Guia do jogador
+
+> Mods
+es: Mods
+ca: Mods
+fr: Mods
+de: Mods
+it: Mod
+pt: Mods
+
+> Demo
+es: Demo
+ca: Demo
+fr: Démo
+de: Demo
+it: Demo
+pt: Demo
+
+> Buy on itch.io · <span data-sale-price="$3.99">$9.99</span>
+es: Comprar en itch.io · <span data-sale-price="3,99 USD">9,99 USD</span>
+ca: Compra a itch.io · <span data-sale-price="3,99 USD">9,99 USD</span>
+fr: Acheter sur itch.io · <span data-sale-price="3,99 $US">9,99 $US</span>
+de: Auf itch.io kaufen · <span data-sale-price="3,99 USD">9,99 USD</span>
+it: Acquista su itch.io · <span data-sale-price="3,99 USD">9,99 USD</span>
+pt: Comprar no itch.io · <span data-sale-price="US$ 3,99">US$ 9,99</span>
+
+> Fourways, a transport tycoon game
+es: Fourways, un juego de gestión de transportes
+ca: Fourways, un joc tycoon de transports
+fr: Fourways, un jeu de gestion de transport
+de: Fourways, ein Aufbauspiel rund um Eisenbahn und Verkehr
+it: Fourways, un gioco gestionale di trasporti
+pt: Fourways, um jogo tycoon de transporte
+
+> Build your transport empire.
+es: Crea tu imperio del transporte.
+ca: Crea el teu imperi del transport.
+fr: Bâtis ton empire du transport.
+de: Baue dein Transportimperium auf.
+it: Crea il tuo impero dei trasporti.
+pt: Crie seu império dos transportes.
+
+> It’s 1950. Start with a bus between two towns or a train hauling coal. Reinvest your profits in new routes by road, rail, sea and air. Watch the towns you connect grow into cities.
+es: Es 1950. Empieza con un autobús entre dos pueblos o un tren de carbón. Reinvierte los beneficios en rutas por carretera, ferrocarril, mar y aire. Verás cómo los pueblos que conectas se convierten en ciudades.
+ca: Som al 1950. Comença amb un autobús entre dos pobles o un tren de carbó. Reinverteix els beneficis en rutes per carretera, ferrocarril, mar i aire. Veuràs com els pobles que connectes es converteixen en ciutats.
+fr: En 1950, lance une ligne de bus entre deux villages ou transporte du charbon par le rail. Réinvestis tes bénéfices dans des lignes de bus, de train, de ferry et d’avion. Regarde les villages que tu relies devenir des villes.
+de: Es ist 1950. Starte mit einem Bus zwischen zwei Dörfern oder einem Kohlezug. Investiere deine Gewinne in neue Bus-, Bahn-, Fähr- und Fluglinien. Sieh zu, wie die Dörfer an deinen Linien zu Städten wachsen.
+it: È il 1950. Inizia con un autobus tra due paesi o un treno carico di carbone. Reinvesti i profitti in nuove linee su strada, su rotaia, per mare e per aria. Guarda i paesi che colleghi trasformarsi in città.
+pt: É 1950. Comece com um ônibus entre duas vilas ou um trem carregado de carvão. Reinvista os lucros em novas rotas por rodovias, ferrovias, mar e ar. Veja as vilas que você conecta virarem cidades.
+
+> Download demo
+es: Descargar demo
+ca: Descarrega la demo
+fr: Télécharger la démo
+de: Demo herunterladen
+it: Scarica la demo
+pt: Baixar demo
+
+> Free demo · Windows and Mac
+es: Demo gratis · Windows y Mac
+ca: Demo gratuïta · Windows i Mac
+fr: Démo gratuite · Windows et Mac
+de: Kostenlose Demo · Windows und Mac
+it: Demo gratuita · Windows e Mac
+pt: Demo grátis · Windows e Mac
+
+> Watch trailer
+es: Ver el tráiler
+ca: Mira el tràiler
+fr: Voir la bande-annonce
+de: Trailer ansehen
+it: Guarda il trailer
+pt: Assista ao trailer
+
+> Road
+es: Carretera
+ca: Carretera
+fr: Route
+de: Straße
+it: Strada
+pt: Estrada
+
+> Rail
+es: Tren
+ca: Ferrocarril
+fr: Rail
+de: Schiene
+it: Ferrovia
+pt: Ferrovia
+
+> Sea
+es: Mar
+ca: Mar
+fr: Mer
+de: Wasser
+it: Mare
+pt: Mar
+
+> Air
+es: Aire
+ca: Aire
+fr: Air
+de: Luft
+it: Aria
+pt: Ar
+
+> Five eras, 1950 to 2010
+es: Cinco eras, de 1950 a 2010
+ca: Cinc eres, del 1950 al 2010
+fr: Cinq ères, de 1950 à 2010
+de: Fünf Ären, 1950 bis 2010
+it: Cinque ere, dal 1950 al 2010
+pt: Cinco eras, de 1950 a 2010
+
+> 45 vehicles
+es: 45 vehículos
+ca: 45 vehicles
+fr: 45 véhicules
+de: 45 Fahrzeuge
+it: 45 veicoli
+pt: 45 veículos
+
+> Rival companies
+es: Empresas rivales
+ca: Empreses rivals
+fr: Entreprises rivales
+de: Rivalen
+it: Compagnie rivali
+pt: Empresas rivais
+
+> Day and night
+es: Día y noche
+ca: Dia i nit
+fr: Jour et nuit
+de: Tag und Nacht
+it: Giorno e notte
+pt: Dia e noite
+
+> Four seasons
+es: Cuatro estaciones
+ca: Quatre estacions
+fr: Quatre saisons
+de: Vier Jahreszeiten
+it: Quattro stagioni
+pt: Quatro estações
+
+> Storms
+es: Tormentas
+ca: Tempestes
+fr: Orages
+de: Stürme
+it: Temporali
+pt: Tempestades
+
+> Seven languages
+es: Siete idiomas
+ca: Set idiomes
+fr: Sept langues
+de: Sieben Sprachen
+it: Sette lingue
+pt: Sete idiomas
+
+> Trailer
+es: Tráiler
+ca: Tràiler
+fr: Bande-annonce
+de: Trailer
+it: Trailer
+pt: Trailer
+
+> From one train to a transport empire.
+es: De un tren a un imperio del transporte.
+ca: D’un tren a un imperi del transport.
+fr: D’un train à un empire du transport.
+de: Vom ersten Zug zum eigenen Streckennetz.
+it: Da un treno a un impero dei trasporti.
+pt: De um trem a um império dos transportes.
+
+> Your first train delivers coal to a power station. Where will the profits take you next? Run buses through town, send ferries across the bay or open your first airport.
+es: Tu primer tren lleva carbón a una central eléctrica. ¿En qué invertirás los beneficios? Pon autobuses en la ciudad, cruza la bahía en ferri o abre tu primer aeropuerto.
+ca: El teu primer tren porta carbó a una central elèctrica. En què invertiràs els beneficis? Posa autobusos a la ciutat, travessa la badia amb ferri o obre el teu primer aeroport.
+fr: Ton premier train livre du charbon à une centrale électrique. Que feras-tu des bénéfices ? Lance des lignes de bus en ville, traverse la baie en ferry ou ouvre ton premier aéroport.
+de: Dein erster Zug liefert Kohle an ein Kraftwerk. Wohin fließen die Gewinne? Lass Busse durch die Stadt fahren, schick Fähren über die Bucht oder eröffne deinen ersten Flughafen.
+it: Il tuo primo treno porta carbone a una centrale elettrica. Come investirai i profitti? Avvia un servizio di autobus in città, attraversa la baia in traghetto o apri il tuo primo aeroporto.
+pt: Seu primeiro trem leva carvão a uma usina elétrica. Onde você vai investir os lucros? Coloque ônibus nas ruas, atravesse a baía de balsa ou abra seu primeiro aeroporto.
+
+> Play trailer
+es: Reproducir tráiler
+ca: Reprodueix el tràiler
+fr: Lire la bande-annonce
+de: Trailer abspielen
+it: Riproduci il trailer
+pt: Reproduzir trailer
+
+> 58 seconds · English captions
+es: 58 segundos · Subtítulos en inglés
+ca: 58 segons · Subtítols en anglès
+fr: 58 secondes · Sous-titres anglais
+de: 58 Sekunden · Englische Untertitel
+it: 58 secondi · Sottotitoli in inglese
+pt: 58 segundos · Legendas em inglês
+
+> You run a transport company.
+es: Diriges una empresa de transportes.
+ca: Portes una empresa de transports.
+fr: Tu diriges une entreprise de transport.
+de: Du führst ein Transportunternehmen.
+it: Gestisci una compagnia di trasporti.
+pt: Você comanda uma empresa de transportes.
+
+> Passengers, mail and cargo turn up all over the map, and people pay to have them carried to where they're wanted. You lay the roads, rails, docks and runways, buy the vehicles and set their routes. Every delivery pays, and the money builds the next line. Here's a first coal route, played in the game.
+es: Construye carreteras, vías, muelles y pistas. Compra vehículos y decide qué paradas hará cada uno. Cobra por llevar pasajeros, correo y carga a su destino y usa lo que ganes para abrir más rutas. Mira cómo se monta una primera ruta para llevar carbón.
+ca: Fes carreteres, vies, molls i pistes. Compra vehicles i decideix on pararan. Cobra per portar passatgers, correu i càrrega a la destinació i fes servir els ingressos per obrir més línies. Mira com es munta una primera ruta per portar carbó.
+fr: Construis des routes, des voies ferrées, des ports et des pistes. Achète des véhicules et choisis leurs arrêts. Le transport des passagers, du courrier et du fret te rapporte de quoi ouvrir d'autres lignes. Regarde comment mettre en place une première ligne pour transporter du charbon.
+de: Baue Straßen, Gleise, Häfen und Startbahnen. Kaufe Fahrzeuge und lege ihre Halte fest. Mit dem Geld aus Fahrten und Lieferungen baust du weitere Strecken. Hier siehst du, wie im Spiel eine erste Kohleroute entsteht.
+it: Costruisci strade, binari, moli e piste. Compra i veicoli e scegli le loro fermate. Usa gli incassi di viaggi e consegne per aprire nuove linee. Guarda come creare nel gioco una prima linea per trasportare il carbone.
+pt: Construa estradas, trilhos, docas e pistas. Compre veículos e decida onde cada um vai parar. Receba por levar passageiros, correio e cargas ao destino e use o dinheiro para abrir mais rotas. Veja como montar a primeira rota para transportar carvão.
+
+> Connect rail
+es: Conectar vía
+ca: Connecta via
+fr: Relier par le rail
+de: Gleis verbinden
+it: Collega con binari
+pt: Ligar por trilhos
+
+> <strong>Connect two places</strong>Click by a coal mine, point at a power station: the best line appears with its price. Click again and it's built.
+es: <strong>Tiende la vía</strong>En Ferrocarril, elige Conectar vía. Haz clic junto a la mina de carbón y mueve el puntero hasta la central eléctrica. Verás el recorrido y su precio. Haz clic para construir la vía.
+ca: <strong>Construeix la via</strong>A Ferrocarril, tria Connecta via. Fes clic a prop de la mina i mou el punter fins a la central. Veuràs el traçat i el preu. Fes clic per construir la via.
+fr: <strong>Pose les voies</strong>Dans Rail, choisis Relier par le rail. Clique près de la mine, puis déplace le pointeur jusqu'à la centrale. Le tracé et le prix s'affichent. Clique pour poser la voie.
+de: <strong>Baue die Gleise</strong>Wähle unter Eisenbahn die Option Gleis verbinden. Klicke neben das Bergwerk und zeige auf das Kraftwerk. Du siehst die Strecke und den Preis. Klicke noch einmal, um zu bauen.
+it: <strong>Posa i binari</strong>In Ferrovie, scegli Collega con binari. Fai clic vicino alla miniera e sposta il puntatore fino alla centrale. Vedrai il percorso e il prezzo. Fai clic per costruire.
+pt: <strong>Construa os trilhos</strong>Em Ferrovia, escolha Ligar por trilhos. Clique perto da mina e leve o ponteiro até a usina. Você vai ver o trajeto e o preço. Clique para construir.
+
+> <strong>Build a station at each end</strong>Drag a platform. The blue area shows what a station picks up and what it takes: coal at the mine, coal at the plant.
+es: <strong>Construye una estación en cada extremo</strong>Arrastra sobre la vía para construir el andén. La zona azul te ayuda a colocar cada estación donde pueda recoger carbón en la mina o entregarlo en la central.
+ca: <strong>Construeix una estació a cada extrem</strong>Arrossega sobre la via per fer l’andana. La zona blava t’ajuda a situar les estacions per recollir carbó a la mina i lliurar-lo a la central.
+fr: <strong>Construis une gare à chaque bout</strong>Glisse le long de la voie pour tracer un quai. La zone bleue t’aide à placer une gare pour charger le charbon à la mine et une autre pour le livrer à la centrale.
+de: <strong>Baue an jedem Ende einen Bahnhof</strong>Ziehe entlang der Gleise einen Bahnsteig. Die blaue Fläche hilft dir, die Bahnhöfe so zu platzieren, dass du Kohle am Bergwerk abholen und am Kraftwerk abliefern kannst.
+it: <strong>Costruisci una stazione a ogni estremità</strong>Trascina lungo i binari per creare una banchina. Usa l’area blu per mettere una stazione dove puoi caricare il carbone alla miniera e l’altra dove puoi consegnarlo alla centrale.
+pt: <strong>Construa uma estação em cada ponta</strong>Arraste ao longo dos trilhos para construir a plataforma. Use a área azul para posicionar uma estação onde você possa carregar carvão na mina e outra onde possa entregá-lo na usina.
+
+> <strong>Build a depot and buy a train</strong>Face the depot toward the track. Press B, choose Trains and Coal, then Pick on map. Click the station at the mine, then the one at the plant. Choose Done and buy the train.
+es: <strong>Construye un depósito y compra un tren</strong>Orienta la entrada hacia la vía. Pulsa B, elige Trenes y Carbón y pulsa Elegir en el mapa. Marca la estación de la mina y luego la de la central. Pulsa Hecho y compra el tren.
+ca: <strong>Construeix un dipòsit i compra un tren</strong>Orienta l’entrada cap a la via. Prem B, tria Trens i Carbó i prem Tria al mapa. Marca l’estació de la mina i després la de la central. Prem Fet i compra el tren.
+fr: <strong>Construis un dépôt et achète un train</strong>Oriente l’entrée vers la voie. Appuie sur B, sélectionne Trains et Charbon, puis Choisir sur la carte. Clique sur la gare de la mine, puis sur celle de la centrale. Clique sur Terminé et achète le train.
+de: <strong>Baue ein Depot und kaufe einen Zug</strong>Richte die Einfahrt zum Gleis aus. Drücke B und wähle Züge, Kohle und dann Auf Karte wählen. Klicke erst auf den Bahnhof der Mine, dann auf den am Kraftwerk. Klicke auf Fertig und kaufe den Zug.
+it: <strong>Costruisci un deposito e compra un treno</strong>Rivolgi l’ingresso verso i binari. Premi B, seleziona Treni e Carbone, poi Scegli sulla mappa. Fai clic sulla stazione della miniera, poi su quella della centrale. Premi Fatto e compra il treno.
+pt: <strong>Construa um depósito e compre um trem</strong>Vire a entrada para os trilhos. Aperte B, selecione Trens e Carvão e clique em Escolher no mapa. Marque a estação da mina e depois a da usina. Clique em Pronto e compre o trem.
+
+> <strong>Get paid</strong>It loads up at the mine and runs to the plant. Every delivery pays: the further and the faster, the more.
+es: <strong>Cobra la entrega</strong>El tren carga carbón en la mina y lo lleva a la central. Cuanto más lejos lo lleves y menos tardes, más cobrarás.
+ca: <strong>Cobra pel lliurament</strong>El tren carrega carbó a la mina i el porta a la central. Com més lluny el portis i menys triguis, més cobraràs.
+fr: <strong>Encaisse à la livraison</strong>Le train charge du charbon à la mine et le livre à la centrale. Plus le trajet est long et la livraison rapide, plus tu gagnes.
+de: <strong>Verdiene an der Lieferung</strong>Der Zug lädt im Bergwerk Kohle und bringt sie zum Kraftwerk. Je weiter und schneller du lieferst, desto mehr verdienst du.
+it: <strong>Incassa alla consegna</strong>Il treno carica il carbone alla miniera e lo porta alla centrale. Più lontano lo porti e meno tempo ci metti, più guadagni.
+pt: <strong>Receba pela entrega</strong>O trem carrega carvão na mina e leva até a usina. Quanto mais longe você leva e menos demora, mais ganha.
+
+> <strong>Then round again, a little bigger each time.</strong> Towns grow where you serve them, industries open and close, five eras bring jets, hydrofoils and electric trains, and rival companies go after the same cargo.
+es: <strong>Amplía tu red.</strong> Las ciudades que conectas crecen y las industrias abren y cierran. A lo largo de cinco eras aparecen aviones a reacción, barcos rápidos y trenes eléctricos. Otras empresas compiten contigo por la carga.
+ca: <strong>Amplia la xarxa.</strong> Les ciutats que connectes creixen i les indústries obren i tanquen. Al llarg de cinc eres arriben avions de reacció, vaixells ràpids i trens elèctrics. Altres empreses competeixen amb tu per la càrrega.
+fr: <strong>Développe ton réseau.</strong> Les villes que tu relies grandissent et les industries ouvrent et ferment. Au fil de cinq ères arrivent des avions à réaction, des bateaux rapides et des trains électriques. Tes concurrents cherchent à transporter les mêmes marchandises.
+de: <strong>Erweitere dein Netz.</strong> Die Städte an deinem Netz wachsen, Betriebe öffnen und schließen. Über fünf Epochen kommen Düsenflugzeuge, schnelle Schiffe und elektrische Züge hinzu. Andere Unternehmen wollen dieselbe Fracht befördern.
+it: <strong>Espandi la rete.</strong> Le città che colleghi crescono e le industrie aprono e chiudono. In cinque epoche arrivano aerei a reazione, navi veloci e treni elettrici. Altre compagnie competono per le stesse merci.
+pt: <strong>Amplie sua rede.</strong> As cidades que você conecta crescem e as indústrias abrem e fecham. Ao longo de cinco eras chegam aviões a jato, barcos rápidos e trens elétricos. Outras empresas disputam as mesmas cargas.
+
+> ways to move: road, rail, sea and air
+es: formas de moverse: carretera, tren, mar y aire
+ca: maneres de transportar: carretera, ferrocarril, mar i aire
+fr: modes de transport : route, rail, mer et air
+de: Verkehrswege: Straße, Schiene, Wasser und Luft
+it: modi di viaggiare: strada, ferrovia, mare e aria
+pt: formas de transporte: estrada, ferrovia, mar e ar
+
+> eras, from 1950 to the green age
+es: eras, de 1950 a la era verde
+ca: eres, del 1950 a l'era verda
+fr: ères, de 1950 à l'ère verte
+de: Ären, von 1950 bis ins Grüne Zeitalter
+it: ere, dal 1950 all'era verde
+pt: eras, de 1950 até a era verde
+
+> vehicles, steam to supersonic
+es: vehículos, del vapor al supersónico
+ca: vehicles, del vapor al supersònic
+fr: véhicules, de la vapeur au supersonique
+de: Fahrzeuge, von Dampf bis Überschall
+it: veicoli, dal vapore al supersonico
+pt: veículos, do vapor ao supersônico
+
+> languages, in the game and on this page
+es: idiomas, en el juego y en esta web
+ca: idiomes, al joc i en aquesta web
+fr: langues, dans le jeu et sur ce site
+de: Sprachen, im Spiel und auf dieser Seite
+it: lingue, nel gioco e su questa pagina
+pt: idiomas, no jogo e nesta página
+
+> types of cargo, from passengers to newspapers
+es: tipos de carga, desde pasajeros hasta periódicos
+ca: tipus de càrrega, des de passatgers fins a diaris
+fr: types de chargements, des passagers aux journaux
+de: Frachtarten, von Fahrgästen bis zu Zeitungen
+it: tipi di carico, dai passeggeri ai giornali
+pt: tipos de carga, de passageiros a jornais
+
+> For Transport Tycoon fans
+es: Para fans de Transport Tycoon
+ca: Per als fans de Transport Tycoon
+fr: Pour les fans de Transport Tycoon
+de: Für Fans von Transport Tycoon
+it: Per i fan di Transport Tycoon
+pt: Para fãs de Transport Tycoon
+
+> In the spirit of Transport Tycoon and OpenTTD.
+es: Con el espíritu de Transport Tycoon y OpenTTD.
+ca: En la línia de Transport Tycoon i OpenTTD.
+fr: Dans l'esprit de Transport Tycoon et d'OpenTTD.
+de: Im Geist von Transport Tycoon und OpenTTD.
+it: Nello spirito di Transport Tycoon e OpenTTD.
+pt: No espírito de Transport Tycoon e OpenTTD.
+
+> If you grew up on Transport Tycoon Deluxe, or still play OpenTTD, you'll know your way around: a map of tiles, road, rail, docks and airports, industries that feed each other and rival companies on the same map. Fourways keeps all that and adds what the classics never had: real-time light from dawn to night, seasons and weather, towns that change with the eras, a guided first route and a list of everything that's stuck.
+es: Si creciste con Transport Tycoon Deluxe, o aún juegas a OpenTTD, te sentirás como en casa: un mapa de casillas, carreteras, vías, muelles y aeropuertos, industrias que se abastecen entre sí y empresas rivales en el mismo mapa. Fourways mantiene todo eso y añade lo que los clásicos nunca tuvieron: luz en tiempo real del amanecer a la noche, estaciones del año y meteorología, ciudades que cambian con las eras, una primera ruta guiada y una lista de todo lo que se ha atascado.
+ca: Si vas créixer jugant a Transport Tycoon Deluxe, o encara jugues a OpenTTD, t'hi sabràs moure de seguida: un mapa de caselles, carreteres, vies, molls i aeroports, indústries que s'abasteixen entre si i empreses rivals al mateix mapa. Fourways ho conserva tot i hi afegeix el que els clàssics no van tenir mai: llum en temps real de l'alba a la nit, les estacions de l'any i el temps que fa, ciutats que canvien amb les eres, una primera ruta guiada i una llista de tot el que s'ha encallat.
+fr: Si tu as grandi avec Transport Tycoon Deluxe, ou si tu joues encore à OpenTTD, tu seras en terrain connu : une carte en cases, des routes, des voies ferrées, des ports et des aéroports, des industries qui s'approvisionnent les unes les autres et des entreprises rivales sur la même carte. Fourways garde tout cela et ajoute ce que les classiques n'avaient jamais eu : une lumière en temps réel de l'aube à la nuit, les saisons et la météo, des villes qui évoluent au fil des ères, un premier itinéraire guidé et la liste de tout ce qui bloque.
+de: Wenn du mit Transport Tycoon Deluxe aufgewachsen bist oder heute noch OpenTTD spielst, findest du dich sofort zurecht: eine Karte aus Feldern, Straßen, Schienen, Häfen und Flughäfen, Industrien, die sich gegenseitig beliefern, und konkurrierende Firmen auf derselben Karte. Fourways behält all das und bringt, was die Klassiker nie hatten: Echtzeit-Licht vom Morgengrauen bis in die Nacht, Jahreszeiten und Wetter, Städte, die sich mit den Ären wandeln, eine geführte erste Route und eine Liste mit allem, was hängt.
+it: Se sei cresciuto con Transport Tycoon Deluxe, o giochi ancora a OpenTTD, ti orienterai subito: una mappa a caselle, strade, ferrovie, moli e aeroporti, industrie che si riforniscono a vicenda e compagnie rivali sulla stessa mappa. Fourways mantiene tutto questo e aggiunge ciò che i classici non avevano: luce in tempo reale dall'alba alla notte, stagioni e meteo, città che cambiano con le ere, un primo percorso guidato e un elenco di tutto ciò che è bloccato.
+pt: Se você cresceu jogando Transport Tycoon Deluxe, ou ainda joga OpenTTD, vai saber se virar: um mapa quadriculado, estradas, ferrovias, docas e aeroportos, indústrias que abastecem umas às outras e empresas rivais no mesmo mapa. O Fourways mantém tudo isso e traz o que os clássicos nunca tiveram: luz em tempo real do amanhecer à noite, estações do ano e clima, cidades que mudam com as eras, uma primeira linha guiada e uma lista de tudo o que travou.
+
+> Fans of Railroad Tycoon's railways, Transport Fever's eras or Mini Metro's tidy lines will feel at home too.
+es: Si te gustan los trenes de Railroad Tycoon, las eras de Transport Fever o las líneas ordenadas de Mini Metro, también te sentirás como en casa.
+ca: Si t'agraden els ferrocarrils de Railroad Tycoon, les eres de Transport Fever o les línies endreçades de Mini Metro, també t'hi sentiràs com a casa.
+fr: Les fans des chemins de fer de Railroad Tycoon, des ères de Transport Fever ou des lignes épurées de Mini Metro s'y sentiront aussi chez eux.
+de: Auch Fans der Eisenbahnen aus Railroad Tycoon, der Ären von Transport Fever oder der klaren Linien von Mini Metro fühlen sich hier zu Hause.
+it: Anche chi ama le ferrovie di Railroad Tycoon, le ere di Transport Fever o le linee ordinate di Mini Metro qui si sentirà a casa.
+pt: Fãs das ferrovias de Railroad Tycoon, das eras de Transport Fever ou das linhas organizadas de Mini Metro também vão se sentir em casa.
+
+> One world, every hour of it
+es: Un mundo, a todas horas
+ca: Un món, a totes hores
+fr: Un monde, à toute heure
+de: Eine Welt, zu jeder Stunde
+it: Un mondo, a ogni ora del giorno
+pt: Um mundo, a qualquer hora
+
+> Seasons turn.<br>The lights come on.
+es: Pasan las estaciones.<br>Se encienden las luces.
+ca: Passen les estacions.<br>S'encenen els llums.
+fr: Les saisons passent.<br>Les lumières s'allument.
+de: Jahreszeiten wechseln.<br>Die Lichter gehen an.
+it: Le stagioni cambiano.<br>Le luci si accendono.
+pt: As estações passam.<br>As luzes se acendem.
+
+> Real-time lighting, a day and night cycle, four seasons and weather that rolls in. Same town, same day's traffic: pick a moment.
+es: Iluminación en tiempo real, ciclo de día y noche, cuatro estaciones y un tiempo que viene y va. La misma ciudad, el mismo tráfico del día: elige un momento.
+ca: Il·luminació en temps real, cicle de dia i nit, quatre estacions i un temps que va canviant. La mateixa ciutat, el mateix trànsit del dia: tria un moment.
+fr: Éclairage en temps réel, alternance du jour et de la nuit, quatre saisons et une météo qui change. Même ville, même trafic : choisis ton moment.
+de: Echtzeit-Beleuchtung, Tag und Nacht, vier Jahreszeiten und Wetter, das aufzieht. Dieselbe Stadt, derselbe Verkehr: Wähl einen Moment.
+it: Luci in tempo reale, ciclo del giorno e della notte, quattro stagioni e un meteo che va e viene. Stessa città, stesso traffico della giornata: scegli un momento.
+pt: Iluminação em tempo real, ciclo de dia e noite, quatro estações e um clima que muda. Mesma cidade, mesmo trânsito do dia: escolha um momento.
+
+> Summer day
+es: Día de verano
+ca: Dia d'estiu
+fr: Jour d'été
+de: Sommertag
+it: Giorno d'estate
+pt: Dia de verão
+
+> Day to night
+es: Del día a la noche
+ca: Del dia a la nit
+fr: Du jour à la nuit
+de: Tag bis Nacht
+it: Dal giorno alla notte
+pt: Do dia à noite
+
+> Night
+es: Noche
+ca: Nit
+fr: Nuit
+de: Nacht
+it: Notte
+pt: Noite
+
+> Autumn
+es: Otoño
+ca: Tardor
+fr: Automne
+de: Herbst
+it: Autunno
+pt: Outono
+
+> Winter
+es: Invierno
+ca: Hivern
+fr: Hiver
+de: Winter
+it: Inverno
+pt: Inverno
+
+> Mist
+es: Niebla
+ca: Boira
+fr: Brume
+de: Nebel
+it: Nebbia
+pt: Neblina
+
+> Rainbow
+es: Arcoíris
+ca: Arc iris
+fr: Arc-en-ciel
+de: Regenbogen
+it: Arcobaleno
+pt: Arco-íris
+
+> Storm
+es: Tormenta
+ca: Tempesta
+fr: Orage
+de: Sturm
+it: Temporale
+pt: Tempestade
+
+> What you'll build
+es: Lo que construirás
+ca: Què construiràs
+fr: Ce que tu vas construire
+de: Was du baust
+it: Cosa costruirai
+pt: O que você vai construir
+
+> From one bus stop to a whole country on the&nbsp;move.
+es: De una parada de autobús a todo un país en&nbsp;marcha.
+ca: D'una parada d'autobús a tot un país en&nbsp;marxa.
+fr: D'un arrêt de bus à tout un pays en&nbsp;mouvement.
+de: Von einer Haltestelle bis zum ganzen Land in&nbsp;Bewegung.
+it: Da una fermata dell'autobus a un intero paese in&nbsp;movimento.
+pt: De uma parada de ônibus a um país inteiro em&nbsp;movimento.
+
+> Road · Rail · Sea · Air
+es: Carretera · Tren · Mar · Aire
+ca: Carretera · Ferrocarril · Mar · Aire
+fr: Route · Rail · Mer · Air
+de: Straße · Schiene · Wasser · Luft
+it: Strada · Ferrovia · Mare · Aria
+pt: Estrada · Ferrovia · Mar · Ar
+
+> Draw a line, and it runs.
+es: Traza una línea y se pone en marcha.
+ca: Traça una línia i a rodar.
+fr: Trace une ligne, et ça roule.
+de: Strecke ziehen, und es läuft.
+it: Traccia una linea, e si parte.
+pt: Trace uma linha, e ela já funciona.
+
+> Buses and trucks, steam to high-speed trains, ferries and freighters, prop planes to jumbo jets. The Connect tool finds the best road or track between two points, diagonals, bridges and tunnels included, and shows the price before you build.
+es: Autobuses y camiones, trenes de vapor y de alta velocidad, ferris y cargueros, de los aviones de hélice a los jumbos. La herramienta Conectar encuentra la mejor carretera o vía entre dos puntos, con diagonales, puentes y túneles incluidos, y te enseña el precio antes de construir.
+ca: Autobusos i camions, trens de vapor i d'alta velocitat, ferris i vaixells de càrrega, avions d'hèlice i jumbos. Les eines Connecta troben la millor carretera o via entre dos punts, amb diagonals, ponts i túnels inclosos, i et mostren el preu abans de construir.
+fr: Bus et camions, trains à vapeur et à grande vitesse, ferrys et cargos, avions à hélices et gros-porteurs. L'outil Relier trouve la meilleure route ou voie entre deux points, diagonales, ponts et tunnels compris, et affiche le prix avant de construire.
+de: Busse und Lkw, Dampfloks bis Hochgeschwindigkeitszüge, Fähren und Frachter, Propellermaschinen bis Jumbojets. Das Werkzeug Verbinden findet die beste Straße oder Gleisstrecke zwischen zwei Punkten, samt Diagonalen, Brücken und Tunneln, und zeigt den Preis, bevor du baust.
+it: Autobus e camion, treni dal vapore all'alta velocità, traghetti e navi merci, aerei a elica e jumbo jet. Lo strumento Collega trova la strada o i binari migliori tra due punti, diagonali, ponti e gallerie compresi, e ti mostra il prezzo prima di costruire.
+pt: Ônibus e caminhões, do trem a vapor ao de alta velocidade, balsas e cargueiros, do avião a hélice ao jumbo. A ferramenta Ligar encontra a melhor estrada ou trilho entre dois pontos, com diagonais, pontes e túneis, e mostra o preço antes de você construir.
+
+> Bring buses, trains, ships and planes together at one interchange
+es: Reúne autobuses, trenes, barcos y aviones en un mismo intercambiador
+ca: Reuneix autobusos, trens, vaixells i avions en un mateix intercanviador
+fr: Réunis bus, trains, bateaux et avions dans un même pôle d’échanges
+de: Verbinde Busse, Züge, Schiffe und Flugzeuge an einem Knotenpunkt
+it: Riunisci autobus, treni, navi e aerei in un unico nodo di scambio
+pt: Conecte ônibus, trens, navios e aviões em um só terminal
+
+> Mixed trains: every wagon unloads where its cargo is wanted
+es: Trenes mixtos: cada vagón descarga donde se necesita su carga
+ca: Trens mixtos: cada vagó descarrega on volen la seva càrrega
+fr: Trains mixtes : chaque wagon décharge là où sa cargaison est attendue
+de: Gemischte Züge: Jeder Waggon lädt dort ab, wo seine Fracht gebraucht wird
+it: Treni misti: ogni vagone scarica dove serve il suo carico
+pt: Trens mistos: cada vagão descarrega onde sua carga é aceita
+
+> Overhead wires for electric locomotives
+es: Catenaria para las locomotoras eléctricas
+ca: Catenària per a locomotores elèctriques
+fr: Caténaire pour les locomotives électriques
+de: Oberleitungen für E-Loks
+it: Catenaria per le locomotive elettriche
+pt: Fiação aérea para locomotivas elétricas
+
+> Bridges and tunnels
+es: Puentes y túneles
+ca: Ponts i túnels
+fr: Ponts et tunnels
+de: Brücken und Tunnel
+it: Ponti e gallerie
+pt: Pontes e túneis
+
+> Five kinds of bridge. Tunnels through the rest.
+es: Cinco tipos de puente. Túneles para lo demás.
+ca: Cinc tipus de pont. I túnels per a la resta.
+fr: Cinq types de ponts. Des tunnels pour le reste.
+de: Fünf Brückentypen. Tunnel für den Rest.
+it: Cinque tipi di ponte. Gallerie per tutto il resto.
+pt: Cinco tipos de ponte. Túneis para o resto.
+
+> Concrete beams for a stream, stone viaducts and steel trusses for a valley, steel arches and suspension bridges once the decades allow them. Hills too steep to climb get a tunnel with stone portals.
+es: Vigas de hormigón para un arroyo, viaductos de piedra y celosías de acero para un valle, arcos de acero y puentes colgantes cuando avanzan las décadas. Las colinas demasiado empinadas se cruzan con un túnel de bocas de piedra.
+ca: Bigues de formigó per a un rierol, viaductes de pedra i entramats d'acer per a una vall, arcs d'acer i ponts penjants quan arriba la seva època. Els turons massa costeruts per pujar-los es travessen amb un túnel amb boques de pedra.
+fr: Poutres en béton pour un ruisseau, viaducs en pierre et treillis en acier pour une vallée, arches en acier et ponts suspendus quand les décennies le permettent. Les collines trop raides ont droit à un tunnel aux portails de pierre.
+de: Betonbalken für einen Bach, Steinviadukte und Stahlfachwerk für ein Tal, Stahlbögen und Hängebrücken, sobald die Jahrzehnte so weit sind. Hügel, die zu steil sind, bekommen einen Tunnel mit Steinportalen.
+it: Travi in cemento per un torrente, viadotti in pietra e tralicci in acciaio per una valle, archi in acciaio e ponti sospesi quando i tempi lo permettono. Le colline troppo ripide si passano in galleria, con imbocchi in pietra.
+pt: Vigas de concreto para um riacho, viadutos de pedra e treliças de aço para um vale, arcos de aço e pontes pênseis quando as décadas permitirem. Morros íngremes demais ganham um túnel com bocas de pedra.
+
+> Supply chains
+es: Cadenas de suministro
+ca: Cadenes industrials
+fr: Chaînes industrielles
+de: Produktionsketten
+it: Filiere
+pt: Cadeias produtivas
+
+> Coal to power. Wood to newspapers. Steel to cars.
+es: Del carbón a la electricidad. De la madera a los periódicos. Del acero a los coches.
+ca: Del carbó a l'electricitat. De la fusta als diaris. De l'acer als cotxes.
+fr: Du charbon à l'électricité. Du bois aux journaux. De l'acier aux voitures.
+de: Kohle zu Strom. Holz zu Zeitungen. Stahl zu Autos.
+it: Dal carbone all'energia. Dal legname ai giornali. Dall'acciaio alle auto.
+pt: Carvão vira energia. Madeira vira jornal. Aço vira carro.
+
+> Mines, farms, wells, mills and plants pass cargo down the line. Industries hire workers from the towns nearby, so bringing people to the gate raises the output. Leave one unserved for too long and it may close.
+es: Minas, granjas, pozos, fábricas y centrales se pasan la carga unas a otras. Las industrias contratan trabajadores de las ciudades cercanas, así que llevar gente hasta la puerta aumenta la producción. Si dejas una sin servicio demasiado tiempo, puede cerrar.
+ca: Mines, granges, pous, serradores i fàbriques es van passant la càrrega. Les indústries contracten treballadors de les ciutats properes, així que portar-los gent fins a la porta fa pujar la producció. Si en deixes una massa temps sense servei, pot tancar.
+fr: Mines, fermes, puits, scieries et usines se passent la cargaison tout au long de la chaîne. Les industries embauchent des travailleurs dans les villes voisines : amène du monde à l'entrée et la production grimpe. Laisse-en une sans service trop longtemps et elle risque de fermer.
+de: Bergwerke, Bauernhöfe, Ölquellen, Mühlen und Werke reichen Fracht die Kette entlang. Industrien stellen Arbeiter aus den Städten in der Nähe ein: Bring Leute ans Werkstor, und die Produktion steigt. Bleibt eine zu lange unbedient, kann sie schließen.
+it: Miniere, fattorie, pozzi, fabbriche e impianti si passano il carico lungo la filiera. Le industrie assumono lavoratori dalle città vicine: portare gente ai cancelli fa salire la produzione. Lasciane una senza servizio troppo a lungo e potrebbe chiudere.
+pt: Minas, fazendas, poços, fábricas e usinas passam a carga adiante. As indústrias contratam trabalhadores das cidades vizinhas, então levar gente até o portão aumenta a produção. Deixe uma sem atendimento por muito tempo e ela pode fechar.
+
+> Time-lapse
+es: Cámara rápida
+ca: A càmera ràpida
+fr: Accéléré
+de: Zeitraffer
+it: Time-lapse
+pt: Time-lapse
+
+> Living towns
+es: Ciudades vivas
+ca: Ciutats vives
+fr: Villes vivantes
+de: Lebendige Städte
+it: Città vive
+pt: Cidades vivas
+
+> Good service grows a city.
+es: Un buen servicio hace crecer una ciudad.
+ca: Un bon servei fa créixer una ciutat.
+fr: Un bon service fait grandir une ville.
+de: Gute Anbindung lässt Städte wachsen.
+it: Un buon servizio fa crescere una città.
+pt: Um bom serviço faz a cidade crescer.
+
+> Homes follow jobs, shops follow residents. Busy stations raise land value, and valuable land brings apartment blocks and office towers. Bigger towns build cinemas, museums, funfairs and stadiums, and their crowds pay tourist fares.
+es: Las casas siguen al trabajo y las tiendas siguen a los vecinos. Las estaciones con mucho movimiento suben el valor del suelo, y el suelo caro trae bloques de pisos y torres de oficinas. Las ciudades más grandes construyen cines, museos, parques de atracciones y estadios, y sus visitantes pagan tarifa turística.
+ca: Les cases van on hi ha feina, i les botigues on hi ha veïns. Les estacions amb molt moviment fan pujar el valor del sòl, i el sòl car porta blocs de pisos i torres d'oficines. Les ciutats més grans construeixen cinemes, museus, parcs d'atraccions i estadis, i la gent que hi va paga tarifa turística.
+fr: Les logements suivent les emplois, les commerces suivent les habitants. Les stations animées font monter la valeur foncière, et un terrain qui prend de la valeur attire immeubles et tours de bureaux. Les grandes villes construisent cinémas, musées, fêtes foraines et stades, et leurs foules paient le tarif touristique.
+de: Wohnungen folgen den Jobs, Läden folgen den Bewohnern. Belebte Stationen steigern den Bodenwert, und wertvoller Boden bringt Wohnblocks und Bürotürme. Größere Städte bauen Kinos, Museen, Rummelplätze und Stadien, und deren Besucher zahlen Touristentarife.
+it: Le case seguono il lavoro, i negozi seguono i residenti. Le stazioni trafficate alzano il valore del terreno, e il terreno di valore porta condomini e torri di uffici. Le città più grandi costruiscono cinema, musei, luna park e stadi, e le loro folle pagano la tariffa turistica.
+pt: As casas seguem os empregos, as lojas seguem os moradores. Estações movimentadas valorizam o terreno, e terrenos valorizados atraem prédios de apartamentos e torres de escritórios. Cidades maiores ganham cinemas, museus, parques de diversões e estádios, e o público paga tarifa turística.
+
+> Town councils that remember what you bulldozed
+es: Ayuntamientos que recuerdan lo que has derribado
+ca: Ajuntaments que recorden què has enderrocat
+fr: Des conseils municipaux qui se souviennent de ce que tu as démoli
+de: Gemeinderäte, die nicht vergessen, was du abgerissen hast
+it: Consigli comunali che si ricordano cosa hai demolito
+pt: Prefeituras que lembram o que você demoliu
+
+> Planned grids and winding old streets
+es: Cuadrículas planificadas y viejas calles sinuosas
+ca: Eixamples en quadrícula i carrers antics i tortuosos
+fr: Quartiers en damier et vieilles rues sinueuses
+de: Schachbrettstraßen und verwinkelte Altstadtgassen
+it: Quartieri a griglia e vecchie strade tortuose
+pt: Quarteirões planejados e velhas ruas sinuosas
+
+> Ports and airports
+es: Puertos y aeropuertos
+ca: Ports i aeroports
+fr: Ports et aéroports
+de: Häfen und Flughäfen
+it: Porti e aeroporti
+pt: Portos e aeroportos
+
+> Take it across the water.
+es: Llévalo por mar y por aire.
+ca: Travessa l'aigua.
+fr: Prends le large.
+de: Ab übers Wasser.
+it: Attraversa il mare.
+pt: Atravesse o mar.
+
+> Docks on the shore, ships that find their own way across the sea, airports where planes take off, cruise and land. Stations built side by side join up, so one interchange can serve rail, road, sea and air.
+es: Muelles en la costa, barcos que encuentran solos su camino por el mar y aeropuertos donde los aviones despegan, vuelan y aterrizan. Las estaciones construidas una al lado de otra se unen, así que un solo intercambiador puede servir a tren, carretera, mar y aire.
+ca: Molls a la costa, vaixells que troben sols el camí per mar, aeroports on els avions s'enlairen, volen i aterren. Les estacions construïdes una al costat de l'altra s'uneixen, de manera que un sol intercanviador pot servir tren, carretera, mar i aire.
+fr: Des ports sur la côte, des bateaux qui trouvent seuls leur chemin en mer, des aéroports où les avions décollent, volent et atterrissent. Les stations construites côte à côte n'en forment qu'une : un seul pôle d'échange peut desservir le rail, la route, la mer et l'air.
+de: Häfen am Ufer, Schiffe, die selbst ihren Weg übers Meer finden, Flughäfen, wo Flugzeuge starten, fliegen und landen. Nebeneinander gebaute Stationen schließen sich zusammen, so bedient ein Umsteigeknoten Schiene, Straße, Wasser und Luft.
+it: Moli sulla costa, navi che trovano da sole la rotta in mare, aeroporti dove gli aerei decollano, volano e atterrano. Le stazioni costruite una accanto all'altra si uniscono, così un solo nodo di scambio può servire ferrovia, strada, mare e aria.
+pt: Docas na costa, navios que acham sozinhos o caminho pelo mar, aeroportos onde aviões decolam, voam e pousam. Estações construídas lado a lado se unem, então um só terminal pode atender trem, estrada, mar e ar.
+
+> An interface that helps
+es: Una interfaz que ayuda
+ca: Una interfície que t'ajuda
+fr: Une interface qui t'aide
+de: Eine Oberfläche, die hilft
+it: Un'interfaccia che aiuta
+pt: Uma interface que ajuda
+
+> See what's stuck, and fix it in one click.
+es: Ve qué se ha atascado y arréglalo con un clic.
+ca: Mira què s'ha encallat i arregla-ho amb un clic.
+fr: Vois ce qui bloque, et répare-le en un clic.
+de: Sieh, was hängt, und lös es mit einem Klick.
+it: Vedi cosa è bloccato e risolvi con un clic.
+pt: Veja o que travou e resolva com um clique.
+
+> The Problems list gathers every lost vehicle, overflowing station and unhappy council, each with a button that takes you to the fix. Hover cards, map layers, named lines that space their vehicles evenly, and an undo for your last 20 builds, refunded in full.
+es: La lista de Problemas reúne cada vehículo perdido, estación desbordada y ayuntamiento descontento, cada uno con un botón que te lleva a la solución. Fichas al pasar el puntero, capas del mapa, líneas con nombre que espacian sus vehículos por igual y un deshacer para tus últimas 20 construcciones, con todo el dinero devuelto.
+ca: La finestra Problemes recull cada vehicle perdut, estació desbordada i ajuntament descontent, cadascun amb un botó que et porta a la solució. Fitxes en passar el punter, capes del mapa, línies amb nom que espaien els vehicles per igual, i un Desfés per a les teves últimes 20 construccions, amb tots els diners retornats.
+fr: La fenêtre Problèmes rassemble chaque véhicule perdu, chaque station débordée et chaque conseil mécontent, avec un bouton qui t'emmène droit à la solution. Fiches au survol, calques de la carte, lignes nommées qui espacent leurs véhicules régulièrement, et l'annulation de tes 20 dernières constructions, remboursées en totalité.
+de: Die Liste Probleme sammelt jedes verirrte Fahrzeug, jede überfüllte Station und jeden verärgerten Gemeinderat, jeweils mit einem Knopf, der dich zur Lösung bringt. Dazu Infokarten unter dem Zeiger, Kartenebenen, benannte Linien, die ihre Fahrzeuge gleichmäßig verteilen, und Rückgängig für deine letzten 20 Bauten, voll erstattet.
+it: La finestra Problemi raccoglie ogni veicolo perso, stazione stracolma e consiglio comunale scontento, ognuno con un pulsante che ti porta alla soluzione. Schede al passaggio del puntatore, livelli mappa, linee con un nome che distanziano i veicoli in modo uniforme e un Annulla per le ultime 20 costruzioni, rimborsate per intero.
+pt: A lista de Problemas reúne cada veículo perdido, estação lotada e prefeitura insatisfeita, cada um com um botão que leva à solução. Fichas ao passar o ponteiro, camadas do mapa, linhas com nome que espaçam os veículos por igual e um desfazer para as suas últimas 20 construções, com reembolso total.
+
+> Rival transport companies
+es: Empresas de transporte rivales
+ca: Empreses de transport rivals
+fr: Entreprises de transport rivales
+de: Konkurrierende Transportfirmen
+it: Compagnie di trasporti rivali
+pt: Empresas de transporte rivais
+
+> Competitors who plan like you do.
+es: Competidores que planifican como tú.
+ca: Competidors que planifiquen com tu.
+fr: Des concurrents qui réfléchissent comme toi.
+de: Konkurrenten, die planen wie du.
+it: Concorrenti che ragionano come te.
+pt: Concorrentes que planejam como você.
+
+> AI companies at three skill levels build bus, truck and rail networks, then take to the water and the air when they can afford it. They chase the industries you serve badly and tear up the routes that never pay.
+es: Empresas de la IA, con tres niveles de dificultad, construyen redes de autobús, camión y tren, y luego se lanzan al mar y al aire cuando se lo pueden permitir. Van a por las industrias que atiendes mal y desmantelan las rutas que nunca dan dinero.
+ca: Empreses que porta l'ordinador, amb tres nivells d'habilitat, construeixen xarxes d'autobusos, camions i trens, i quan s'ho poden permetre es llancen al mar i a l'aire. Van a buscar les indústries que serveixes malament i desmunten les rutes que no donen diners.
+fr: Des entreprises gérées par l'ordinateur, à trois niveaux de difficulté, construisent des réseaux de bus, de camions et de trains, puis passent à la mer et aux airs quand elles en ont les moyens. Elles convoitent les industries que tu dessers mal et démolissent les itinéraires qui ne rapportent jamais.
+de: KI-Firmen in drei Stärken bauen Bus-, Lkw- und Bahnnetze und gehen aufs Wasser und in die Luft, sobald sie es sich leisten können. Sie jagen dir die Industrien ab, die du schlecht bedienst, und reißen die Routen ab, die sich nie lohnen.
+it: Compagnie guidate dall'IA, con tre livelli di abilità, costruiscono reti di autobus, camion e treni, poi passano al mare e al cielo quando possono permetterselo. Puntano alle industrie che servi male e smantellano i percorsi che non rendono mai.
+pt: Empresas controladas pela IA, em três níveis de habilidade, constroem redes de ônibus, caminhões e trens e, quando têm dinheiro, partem para o mar e o ar. Elas disputam as indústrias que você atende mal e desmontam as rotas que nunca dão lucro.
+
+> 45 vehicles, steam to supersonic.
+es: 45 vehículos, del vapor al supersónico.
+ca: 45 vehicles, del vapor al supersònic.
+fr: 45 véhicules, de la vapeur au supersonique.
+de: 45 Fahrzeuge, von Dampf bis Überschall.
+it: 45 veicoli, dal vapore al supersonico.
+pt: 45 veículos, do vapor ao supersônico.
+
+> From the Kestrel steam engine to the Aurora H2 airliner, each model comes straight from the game.
+es: Desde la locomotora de vapor Kestrel hasta el avión Aurora H2, todos los modelos vienen directamente del juego.
+ca: Des de la locomotora de vapor Kestrel fins a l’avió Aurora H2, tots els models surten directament del joc.
+fr: De la locomotive à vapeur Kestrel à l’avion de ligne Aurora H2, tous les modèles viennent directement du jeu.
+de: Von der Dampflok Kestrel bis zum Passagierflugzeug Aurora H2 stammen alle Modelle direkt aus dem Spiel.
+it: Dalla locomotiva a vapore Kestrel all’aereo di linea Aurora H2, tutti i modelli provengono direttamente dal gioco.
+pt: Da locomotiva a vapor Kestrel ao avião de passageiros Aurora H2, todos os modelos vêm diretamente do jogo.
+
+> Pick a vehicle to see it from every angle.
+es: Elige un vehículo para verlo desde todos los ángulos.
+ca: Tria un vehicle per veure’l des de tots els angles.
+fr: Choisis un véhicule pour le voir sous tous les angles.
+de: Wähle ein Fahrzeug, um es von allen Seiten zu sehen.
+it: Scegli un veicolo per vederlo da ogni angolazione.
+pt: Escolha um veículo para vê-lo de todos os ângulos.
+
+> Five ages
+es: Cinco eras
+ca: Cinc eres
+fr: Cinq ères
+de: Fünf Zeitalter
+it: Cinque ere
+pt: Cinco eras
+
+> The map keeps changing under you.
+es: El mapa no deja de cambiar bajo tus pies.
+ca: El mapa no para de canviar sota els teus peus.
+fr: La carte change sous tes pieds.
+de: Die Karte bleibt nie, wie sie ist.
+it: La mappa cambia sotto i tuoi occhi.
+pt: O mapa não para de mudar.
+
+> Each era brings new vehicles and buildings, and rewrites the industry chains.
+es: Cada era trae vehículos y edificios nuevos, y rehace las cadenas industriales.
+ca: Cada era porta vehicles i edificis nous, i capgira les cadenes industrials.
+fr: Chaque ère apporte de nouveaux véhicules et bâtiments, et redessine les chaînes industrielles.
+de: Jede Ära bringt neue Fahrzeuge und Gebäude und stellt die Industrieketten neu auf.
+it: Ogni era porta nuovi veicoli ed edifici e riscrive le filiere industriali.
+pt: Cada era traz novos veículos e edifícios e reescreve as cadeias produtivas.
+
+> Post-war
+es: Posguerra
+ca: Postguerra
+fr: Après-guerre
+de: Nachkriegszeit
+it: Dopoguerra
+pt: Pós-guerra
+
+> Steam, buses and the first chains: coal, wood, grain, oil, iron.
+es: Vapor, autobuses y las primeras cadenas: carbón, madera, cereales, petróleo, hierro.
+ca: Vapor, autobusos i les primeres cadenes: carbó, fusta, cereals, petroli, ferro.
+fr: Vapeur, bus et premières chaînes : charbon, bois, céréales, pétrole, fer.
+de: Dampf, Busse und die ersten Ketten: Kohle, Holz, Getreide, Öl, Eisen.
+it: Vapore, autobus e le prime filiere: carbone, legname, cereali, petrolio, ferro.
+pt: Vapor, ônibus e as primeiras cadeias: carvão, madeira, grãos, petróleo, ferro.
+
+> Jet age
+es: Era del reactor
+ca: Era del reactor
+fr: Ère du jet
+de: Düsenzeitalter
+it: Era del jet
+pt: Era do jato
+
+> Jets and diesels. Refineries make plastics; power stations burn oil too.
+es: Reactores y diésel. Las refinerías hacen plásticos; las centrales eléctricas también queman petróleo.
+ca: Reactors i dièsels. Les refineries fan plàstics; les centrals elèctriques també cremen petroli.
+fr: Jets et diesels. Les raffineries produisent des plastiques ; les centrales brûlent aussi du pétrole.
+de: Jets und Dieselloks. Raffinerien machen Kunststoffe, Kraftwerke verfeuern auch Öl.
+it: Jet e diesel. Le raffinerie producono plastica; le centrali bruciano anche petrolio.
+pt: Jatos e diesel. Refinarias fazem plásticos; usinas elétricas também queimam petróleo.
+
+> Late century
+es: Fin de siglo
+ca: Final de segle
+fr: Fin de siècle
+de: Jahrhundertende
+it: Fine secolo
+pt: Fim de século
+
+> Every house makes waste, and recycling plants turn it into goods.
+es: Cada casa produce residuos, y las plantas de reciclaje los convierten en mercancías.
+ca: Cada casa genera residus, i les plantes de reciclatge els converteixen en mercaderies.
+fr: Chaque maison produit des déchets, et les centres de recyclage en font des marchandises.
+de: Jedes Haus macht Abfall, und Recyclinganlagen machen Güter daraus.
+it: Ogni casa produce rifiuti, e gli impianti di riciclaggio li trasformano in merci.
+pt: Toda casa produz resíduos, e as usinas de reciclagem os transformam em mercadorias.
+
+> Information age
+es: Era de la información
+ca: Era de la informació
+fr: Ère de l'information
+de: Informationszeitalter
+it: Era dell'informazione
+pt: Era da informação
+
+> Electronics that spoil in days, car plants with three inputs, office towers.
+es: Componentes electrónicos que pierden valor en pocos días, fábricas de coches que necesitan tres materiales y torres de oficinas.
+ca: Components electrònics que perden valor en pocs dies, fàbriques de cotxes que necessiten tres materials i torres d'oficines.
+fr: Des composants électroniques qui perdent de la valeur en quelques jours, des usines automobiles qui ont besoin de trois matériaux et des tours de bureaux.
+de: Elektronik verliert schon nach wenigen Tagen an Wert, Autofabriken brauchen drei Materialsorten, und Bürohochhäuser kommen hinzu.
+it: Componenti elettronici che perdono valore in pochi giorni, fabbriche di auto che richiedono tre materiali e torri di uffici.
+pt: Componentes eletrônicos que perdem valor em poucos dias, fábricas de carros que precisam de três materiais e torres de escritórios.
+
+> Green age
+es: Era verde
+ca: Era verda
+fr: Ère verte
+de: Grünes Zeitalter
+it: Era verde
+pt: Era verde
+
+> Coal fades, wind farms rise, electric trucks, ferries and planes arrive.
+es: El carbón pierde fuerza, surgen los parques eólicos y llegan camiones, ferris y aviones eléctricos.
+ca: El carbó s'apaga, s'aixequen parcs eòlics i arriben camions, ferris i avions elèctrics.
+fr: Le charbon décline, les parcs éoliens se dressent, camions, ferrys et avions électriques arrivent.
+de: Die Kohle schwindet, Windparks entstehen, elektrische Lkw, Fähren und Flugzeuge kommen.
+it: Il carbone tramonta, sorgono i parchi eolici, arrivano camion, traghetti e aerei elettrici.
+pt: O carvão perde força, surgem parques eólicos, chegam caminhões, balsas e aviões elétricos.
+
+> Free demo
+es: Demo gratis
+ca: Demo gratuïta
+fr: Démo gratuite
+de: Kostenlose Demo
+it: Demo gratuita
+pt: Demo grátis
+
+> Your network<br>starts here.
+es: Tu red<br>empieza aquí.
+ca: La teva xarxa<br>comença aquí.
+fr: Ton réseau<br>commence ici.
+de: Dein Netz<br>beginnt hier.
+it: La tua rete<br>parte da qui.
+pt: Sua rede<br>começa aqui.
+
+> Play the free demo for 30 minutes total on this device. Pausing stops the timer. Start in 1950 with eight vehicle models and post-war technology on a 128 × 128 map.
+es: Juega a la demo gratis durante 30 minutos en total en este dispositivo. La pausa detiene el reloj. Empieza en 1950 con ocho modelos de vehículos y tecnología de posguerra en un mapa de 128 × 128.
+ca: Juga a la demo gratuïta durant 30 minuts en total en aquest dispositiu. La pausa atura el rellotge. Comença el 1950 amb vuit models de vehicles i tecnologia de postguerra en un mapa de 128 × 128.
+fr: Joue à la démo gratuite pendant 30 minutes au total sur cet appareil. La pause arrête le chrono. Commence en 1950 avec huit modèles de véhicules et les technologies de l’après-guerre sur une carte de 128 × 128.
+de: Spiele die kostenlose Demo auf diesem Gerät insgesamt 30 Minuten. In der Pause stoppt die Uhr. Starte 1950 mit acht Fahrzeugmodellen und Technik der Nachkriegszeit auf einer Karte mit 128 × 128 Feldern.
+it: Prova la demo gratuita per 30 minuti in totale su questo dispositivo. La pausa ferma il timer. Inizia nel 1950 con otto modelli di veicoli e tecnologia del dopoguerra su una mappa di 128 × 128.
+pt: Jogue a demo grátis por 30 minutos no total neste dispositivo. Pausar interrompe a contagem. Comece em 1950 com oito modelos de veículos e tecnologia do pós-guerra em um mapa de 128 × 128.
+
+> Windows demo
+es: Demo para Windows
+ca: Demo per a Windows
+fr: Démo pour Windows
+de: Windows-Demo
+it: Demo per Windows
+pt: Demo para Windows
+
+> Installer, no admin rights needed
+es: Instalador, sin permisos de administrador
+ca: Instal·lador, sense permisos d'administrador
+fr: Installateur, sans droits d'administrateur
+de: Installer, keine Adminrechte nötig
+it: Installer, senza permessi di amministratore
+pt: Instalador, sem precisar de administrador
+
+> macOS demo
+es: Demo para macOS
+ca: Demo per a macOS
+fr: Démo pour macOS
+de: macOS-Demo
+it: Demo per macOS
+pt: Demo para macOS
+
+> App for Intel and Apple Silicon
+es: App para Intel y Apple Silicon
+ca: Aplicació per a Intel i Apple Silicon
+fr: Application pour Intel et Apple Silicon
+de: App für Intel und Apple Silicon
+it: App per Intel e Apple Silicon
+pt: App para Intel e Apple Silicon
+
+> Keep playing with your demo save in the full game.
+es: Continúa tu partida de la demo en el juego completo.
+ca: Continua la partida de la demo al joc complet.
+fr: Reprenez votre partie de la démo dans le jeu complet.
+de: Spiele mit deinem Demo-Spielstand in der Vollversion weiter.
+it: Continua la partita della demo nel gioco completo.
+pt: Continue sua partida da demo no jogo completo.
+
+> <strong>On a Mac</strong>, unzip the download, move Fourways Demo to Applications and open it. The current build is signed and notarized by Apple.
+es: <strong>En un Mac</strong>, descomprime el archivo, mueve Fourways Demo a Aplicaciones y ábrelo. La versión actual está firmada y notarizada por Apple.
+ca: <strong>En un Mac</strong>, descomprimeix el fitxer, mou Fourways Demo a Aplicacions i obre'l. La versió actual està signada i notaritzada per Apple.
+fr: <strong>Sur Mac</strong>, décompresse le fichier téléchargé, déplace Fourways Demo dans Applications et ouvre-le. La version actuelle est signée et notarisée par Apple.
+de: <strong>Auf einem Mac</strong> entpackst du den Download, verschiebst Fourways Demo in den Ordner „Programme“ und öffnest es. Die aktuelle Version ist signiert und von Apple notarisiert.
+it: <strong>Su Mac</strong>, decomprimi il file scaricato, sposta Fourways Demo in Applicazioni e aprilo. La versione attuale è firmata e notarizzata da Apple.
+pt: <strong>No Mac</strong>, descompacte o arquivo baixado, mova o Fourways Demo para Aplicativos e abra o jogo. A versão atual é assinada e notarizada pela Apple.
+
+> What's new in <span data-version></span>
+es: Novedades de la versión <span data-version></span>
+ca: Novetats de la versió <span data-version></span>
+fr: Nouveautés de la version <span data-version></span>
+de: Neu in <span data-version></span>
+it: Novità della versione <span data-version></span>
+pt: Novidades da versão <span data-version></span>
+
+> In English, Spanish, Catalan, French, German, Italian and Brazilian Portuguese: pick one in Settings, any time.
+es: En inglés, español, catalán, francés, alemán, italiano y portugués de Brasil: elige uno en Ajustes cuando quieras.
+ca: En anglès, castellà, català, francès, alemany, italià i portuguès del Brasil: tria'n un a Configuració, quan vulguis.
+fr: En anglais, espagnol, catalan, français, allemand, italien et portugais du Brésil : choisis ta langue dans les Paramètres, quand tu veux.
+de: Auf Englisch, Spanisch, Katalanisch, Französisch, Deutsch, Italienisch und brasilianischem Portugiesisch: Wähl sie jederzeit in den Einstellungen.
+it: In inglese, spagnolo, catalano, francese, tedesco, italiano e portoghese brasiliano: scegli la lingua in Impostazioni, quando vuoi.
+pt: Em inglês, espanhol, catalão, francês, alemão, italiano e português do Brasil: escolha um em Configurações, quando quiser.
+
+> All releases
+es: Todas las versiones
+ca: Totes les versions
+fr: Toutes les versions
+de: Alle Versionen
+it: Tutte le versioni
+pt: Todas as versões
+
+> Questions
+es: Preguntas
+ca: Preguntes
+fr: Questions
+de: Fragen
+it: Domande
+pt: Perguntas
+
+> Good to know.
+es: Conviene saberlo.
+ca: Coses que val la pena saber.
+fr: Bon à savoir.
+de: Gut zu wissen.
+it: Buono a sapersi.
+pt: Bom saber.
+
+> Is Fourways free?
+es: ¿Fourways es gratis?
+ca: Fourways és gratis?
+fr: Fourways est-il gratuit ?
+de: Ist Fourways kostenlos?
+it: Fourways è gratis?
+pt: O Fourways é grátis?
+
+> The 30-minute demo is free. Buy the full game on itch.io for <span data-sale-price="$3.99">$9.99</span> and keep playing with your demo save. One purchase includes Windows and Mac.
+es: La demo de 30 minutos es gratis. Compra el juego completo en itch.io por <span data-sale-price="3,99 USD">9,99 USD</span> y continúa tu partida. Una sola compra incluye Windows y Mac.
+ca: La demo de 30 minuts és gratuïta. Compra el joc complet a itch.io per <span data-sale-price="3,99 USD">9,99 USD</span> i continua la partida. Una sola compra inclou Windows i Mac.
+fr: La démo de 30 minutes est gratuite. Achetez le jeu complet sur itch.io pour <span data-sale-price="3,99 $US">9,99 $US</span> et reprenez votre partie. Un seul achat inclut les versions Windows et Mac.
+de: Die 30-minütige Demo ist kostenlos. Kaufe die Vollversion auf itch.io für <span data-sale-price="3,99 USD">9,99 USD</span> und spiele mit deinem Spielstand weiter. Ein Kauf gilt für Windows und Mac.
+it: La demo di 30 minuti è gratuita. Acquista il gioco completo su itch.io per <span data-sale-price="3,99 USD">9,99 USD</span> e continua la partita. Un solo acquisto include le versioni Windows e Mac.
+pt: A demo de 30 minutos é grátis. Compre o jogo completo no itch.io por <span data-sale-price="US$ 3,99">US$ 9,99</span> e continue sua partida. Uma única compra inclui as versões para Windows e Mac.
+
+> What do I need to play it?
+es: ¿Qué necesito para jugar?
+ca: Què necessito per jugar-hi?
+fr: Que faut-il pour y jouer ?
+de: Was brauche ich zum Spielen?
+it: Cosa mi serve per giocare?
+pt: O que eu preciso para jogar?
+
+> A Windows PC (the installer needs no admin rights) or a Mac with an Intel or Apple Silicon chip. Play with a mouse, a trackpad, or an Xbox or PlayStation controller.
+es: Un PC con Windows (el instalador no necesita permisos de administrador) o un Mac con chip Intel o Apple Silicon. Se juega con ratón, panel táctil o mando de Xbox o PlayStation.
+ca: Un PC amb Windows (l'instal·lador no demana permisos d'administrador) o un Mac amb xip Intel o Apple Silicon. Es juga amb ratolí, panell tàctil o un comandament d'Xbox o PlayStation.
+fr: Un PC Windows (l'installateur ne demande pas de droits d'administrateur) ou un Mac avec une puce Intel ou Apple Silicon. Joue à la souris, au trackpad ou avec une manette Xbox ou PlayStation.
+de: Einen Windows-PC (der Installer braucht keine Adminrechte) oder einen Mac mit Intel- oder Apple-Silicon-Chip. Gespielt wird mit Maus, Trackpad oder einem Xbox- oder PlayStation-Controller.
+it: Un PC Windows (l'installer non richiede permessi di amministratore) o un Mac con chip Intel o Apple Silicon. Puoi giocare con mouse, trackpad o un controller Xbox o PlayStation.
+pt: Um PC com Windows (o instalador não pede permissão de administrador) ou um Mac com chip Intel ou Apple Silicon. Jogue com mouse, touchpad ou um controle de Xbox ou PlayStation.
+
+> Is it like Transport Tycoon or OpenTTD?
+es: ¿Se parece a Transport Tycoon u OpenTTD?
+ca: S'assembla a Transport Tycoon o OpenTTD?
+fr: Est-ce que ça ressemble à Transport Tycoon ou OpenTTD ?
+de: Ist es wie Transport Tycoon oder OpenTTD?
+it: È simile a Transport Tycoon o OpenTTD?
+pt: É parecido com Transport Tycoon ou OpenTTD?
+
+> Yes, in spirit: you build road, rail, sea and air routes on a map of tiles and carry passengers, mail and cargo between towns and industries. Fourways adds real-time lighting, seasons and weather, five eras that change the industry chains, and rival companies that build networks of their own.
+es: Sí, en lo esencial: construyes rutas por carretera, tren, mar y aire en un mapa de casillas y llevas pasajeros, correo y carga entre ciudades e industrias. Fourways añade iluminación en tiempo real, estaciones del año y meteorología, cinco eras que cambian las cadenas industriales y empresas rivales que construyen sus propias redes.
+ca: Sí, en essència: construeixes rutes per carretera, ferrocarril, mar i aire sobre un mapa de caselles i transportes passatgers, correu i càrrega entre ciutats i indústries. Fourways hi afegeix il·luminació en temps real, les estacions de l'any i el temps que fa, cinc eres que canvien les cadenes industrials i empreses rivals que construeixen les seves pròpies xarxes.
+fr: Oui, dans l'esprit : tu construis des lignes routières, ferroviaires, maritimes et aériennes sur une carte en cases, et tu transportes passagers, courrier et fret entre villes et industries. Fourways y ajoute un éclairage en temps réel, les saisons et la météo, cinq ères qui transforment les chaînes industrielles, et des entreprises rivales qui bâtissent leurs propres réseaux.
+de: Ja, im Geist: Du baust Straßen-, Eisenbahn-, Schiffs- und Flugrouten auf einer Karte aus Feldern und beförderst Passagiere, Post und Fracht zwischen Städten und Industrien. Dazu bringt Fourways Echtzeit-Beleuchtung, Jahreszeiten und Wetter, fünf Ären, die die Industrieketten verändern, und konkurrierende Firmen, die eigene Netze aufbauen.
+it: Sì, nello spirito: è un gestionale di trasporti in cui costruisci percorsi su strada, ferrovia, mare e aria su una mappa a caselle e trasporti passeggeri, posta e merci tra città e industrie. Fourways aggiunge luci in tempo reale, stagioni e meteo, cinque ere che cambiano le filiere industriali e compagnie rivali che costruiscono reti tutte loro.
+pt: Sim, na essência: você constrói rotas por estrada, ferrovia, mar e ar num mapa quadriculado e leva passageiros, correio e carga entre cidades e indústrias. O Fourways acrescenta iluminação em tempo real, estações do ano e clima, cinco eras que mudam as cadeias produtivas e empresas rivais que montam suas próprias redes.
+
+> Is there a tutorial?
+es: ¿Tiene tutorial?
+ca: Hi ha un tutorial?
+fr: Y a-t-il un tutoriel ?
+de: Gibt es ein Tutorial?
+it: C'è un tutorial?
+pt: O jogo tem tutorial?
+
+> A five-minute guided tour builds a first bus route with you in the real game, and the <a href="guide/">player's guide</a> (press H in the game) explains everything else.
+es: Sí. Con la Visita guiada puedes crear tu primera línea de autobús en unos cinco minutos. Para montar tu primera ruta de tren, pulsa H y abre Inicio rápido en la <a href="guide/">guía del jugador</a>.
+ca: Sí. Amb la Visita guiada pots crear la teva primera línia d’autobús en uns cinc minuts. Per muntar la primera ruta de tren, prem H i obre la pàgina d’inici de la <a href="guide/">guia del joc</a>.
+fr: Oui. La visite guidée t’aide à créer ta première ligne de bus en cinq minutes environ. Pour créer ta première ligne de train, ouvre le <a href="guide/">guide du joueur</a> avec H.
+de: Ja. In der geführten Tour baust du in etwa fünf Minuten deine erste Buslinie. Für deine erste Zugstrecke öffnest du mit H die <a href="guide/">Spielanleitung</a>.
+it: Sì. Con la visita guidata crei la tua prima linea di autobus in circa cinque minuti. Per creare la tua prima linea ferroviaria, premi H e apri la <a href="guide/">guida del gioco</a>.
+pt: Sim. A visita guiada ajuda você a montar sua primeira linha de ônibus em cerca de cinco minutos. Para montar sua primeira rota de trem, pressione H e abra o <a href="guide/">guia do jogador</a>.
+
+> Which languages does it come in?
+es: ¿En qué idiomas está?
+ca: En quins idiomes es pot jugar?
+fr: En quelles langues est-il disponible ?
+de: In welchen Sprachen gibt es das Spiel?
+it: In quali lingue è disponibile?
+pt: Em quais idiomas ele está disponível?
+
+> English, Spanish, Catalan, French, German, Italian and Brazilian Portuguese. Switch in Settings at any time.
+es: Inglés, español, catalán, francés, alemán, italiano y portugués de Brasil. Puedes cambiarlo en Ajustes cuando quieras.
+ca: Anglès, castellà, català, francès, alemany, italià i portuguès del Brasil. Pots canviar-lo a Configuració quan vulguis.
+fr: Anglais, espagnol, catalan, français, allemand, italien et portugais du Brésil. Tu peux en changer à tout moment dans les Paramètres.
+de: Englisch, Spanisch, Katalanisch, Französisch, Deutsch, Italienisch und brasilianisches Portugiesisch. Wechseln kannst du jederzeit in den Einstellungen.
+it: Inglese, spagnolo, catalano, francese, tedesco, italiano e portoghese brasiliano. Puoi cambiare lingua in Impostazioni in qualsiasi momento.
+pt: Inglês, espanhol, catalão, francês, alemão, italiano e português do Brasil. Troque em Configurações quando quiser.
+
+> Can I make mods?
+es: ¿Puedo crear mods?
+ca: Puc fer mods?
+fr: Puis-je créer des mods ?
+de: Kann ich Mods erstellen?
+it: Posso creare mod?
+pt: Posso criar mods?
+
+> Mods require the full game. <a href="mods/" data-local>Make your first mod</a> with the sample locomotive, or explore the reference for vehicles, maps, translations and gameplay scripts.
+es: Los mods requieren el juego completo. <a href="mods/" data-local>Crea tu primer mod</a> con la locomotora de ejemplo o consulta la referencia sobre vehículos, mapas, traducciones y scripts de juego.
+ca: Els mods requereixen el joc complet. <a href="mods/" data-local>Fes el teu primer mod</a> amb la locomotora de mostra o consulta la referència sobre vehicles, mapes, traduccions i scripts de joc.
+fr: Les mods nécessitent le jeu complet. <a href="mods/" data-local>Crée ton premier mod</a> avec la locomotive d’exemple ou consulte la référence sur les véhicules, les cartes, les traductions et les scripts de jeu.
+de: Mods sind nur in der Vollversion verfügbar. <a href="mods/" data-local>Erstelle deinen ersten Mod</a> mit der Beispiel-Lok oder lies die Referenz zu Fahrzeugen, Karten, Übersetzungen und Spielskripten.
+it: Le mod richiedono il gioco completo. <a href="mods/" data-local>Crea la tua prima mod</a> con la locomotiva di esempio o consulta la guida di riferimento su veicoli, mappe, traduzioni e script di gioco.
+pt: Os mods exigem o jogo completo. <a href="mods/" data-local>Crie seu primeiro mod</a> com a locomotiva de exemplo ou consulte a referência sobre veículos, mapas, traduções e scripts de jogo.
+
+> Press kit
+es: Kit de prensa
+ca: Dossier de premsa
+fr: Kit de presse
+de: Pressekit
+it: Kit stampa
+pt: Kit de imprensa
+
+> Privacy and legal notice
+es: Privacidad y aviso legal
+ca: Privacitat i avís legal
+fr: Confidentialité et mentions légales
+de: Datenschutz und Impressum
+it: Privacy e note legali
+pt: Privacidade e aviso legal
+
+> Drag to rotate
+es: Arrastra para girar
+ca: Arrossega per girar
+fr: Fais glisser pour tourner
+de: Zum Drehen ziehen
+it: Trascina per ruotare
+pt: Arraste para girar
+
+> Free demo %s
+es: Demo gratis %s
+ca: Demo gratuïta %s
+fr: Démo gratuite %s
+de: Kostenlose Demo %s
+it: Demo gratuita %s
+pt: Demo grátis %s
+
+> Free demo %s for Mac
+es: Demo gratis %s para Mac
+ca: Demo gratuïta %s per a Mac
+fr: Démo gratuite %s pour Mac
+de: Kostenlose Demo %s für Mac
+it: Demo gratuita %s per Mac
+pt: Demo grátis %s para Mac
+
+> Free demo %s for Windows
+es: Demo gratis %s para Windows
+ca: Demo gratuïta %s per a Windows
+fr: Démo gratuite %s pour Windows
+de: Kostenlose Demo %s für Windows
+it: Demo gratuita %s per Windows
+pt: Demo grátis %s para Windows
+
+> Installer · %s
+es: Instalador · %s
+ca: Instal·lador · %s
+fr: Installateur · %s
+de: Installer · %s
+it: Installer · %s
+pt: Instalador · %s
+
+> Intel and Apple Silicon · %s
+es: Intel y Apple Silicon · %s
+ca: Intel i Apple Silicon · %s
+fr: Intel et Apple Silicon · %s
+de: Intel und Apple Silicon · %s
+it: Intel e Apple Silicon · %s
+pt: Intel e Apple Silicon · %s
+
+> Play the video
+es: Reproducir el vídeo
+ca: Reprodueix el vídeo
+fr: Lire la vidéo
+de: Video abspielen
+it: Riproduci il video
+pt: Reproduzir o vídeo
+
+> Pause the video
+es: Pausar el vídeo
+ca: Posa en pausa el vídeo
+fr: Mettre la vidéo en pause
+de: Video anhalten
+it: Metti in pausa il video
+pt: Pausar o vídeo
+
+> Rail station
+es: Estación de tren
+ca: Estació de tren
+fr: Gare
+de: Bahnhof
+it: Stazione ferroviaria
+pt: Estação de trem
+
+> Trains
+es: Trenes
+ca: Trens
+fr: Trains
+de: Züge
+it: Treni
+pt: Trens
+
+> First delivery
+es: Primera entrega
+ca: Primer lliurament
+fr: Première livraison
+de: Erste Lieferung
+it: Prima consegna
+pt: Primeira entrega
+
+> View %s in 360°
+es: Ver %s en 360°
+ca: Mostra %s en 360°
+fr: Voir %s à 360°
+de: %s in der 360°-Ansicht öffnen
+it: Guarda %s a 360°
+pt: Ver %s em 360°
+
+> Loading views…
+es: Cargando vistas…
+ca: S’estan carregant les vistes…
+fr: Chargement des vues…
+de: Ansichten werden geladen…
+it: Caricamento delle viste…
+pt: Carregando vistas…
+
+> Only the still image is available.
+es: Solo está disponible la imagen fija.
+ca: Només hi ha disponible la imatge fixa.
+fr: Seule l’image fixe est disponible.
+de: Nur das Standbild ist verfügbar.
+it: È disponibile solo l’immagine statica.
+pt: Apenas a imagem estática está disponível.
+
+> Retry video
+es: Reintentar vídeo
+ca: Torna a provar el vídeo
+fr: Relancer la vidéo
+de: Video erneut laden
+it: Ricarica il video
+pt: Recarregar vídeo
+
+> Retry image
+es: Recargar imagen
+ca: Torna a carregar la imatge
+fr: Recharger l’image
+de: Bild erneut laden
+it: Ricarica l’immagine
+pt: Recarregar imagem

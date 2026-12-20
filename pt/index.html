@@ -1,0 +1,484 @@
+<!doctype html>
+<html lang="pt-BR" data-root="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fourways – Jogo tycoon de transporte para PC e Mac</title>
+<meta name="description" content="Crie um império dos transportes em Fourways para Windows e Mac. A partir de 1950, conecte cidades por rodovias, ferrovias, mar e ar.">
+<meta name="theme-color" content="#0b1226">
+<link rel="icon" href="../icon-16.png" sizes="16x16" type="image/png">
+<link rel="icon" href="../icon-24.png" sizes="24x24" type="image/png">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../icon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Fourways – Jogo tycoon de transporte para PC e Mac">
+<meta property="og:description" content="Comece com uma única rota em 1950. Crie um império dos transportes por rodovias, ferrovias, mar e ar e veja as vilas que você conecta virarem cidades.">
+<meta property="og:url" content="https://fourways-game.com/pt/">
+<meta property="og:image" content="https://fourways-game.com/img/og.jpg">
+<link rel="canonical" href="https://fourways-game.com/pt/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" hreflang="en" href="https://fourways-game.com/">
+<link rel="alternate" hreflang="es" href="https://fourways-game.com/es/">
+<link rel="alternate" hreflang="ca" href="https://fourways-game.com/ca/">
+<link rel="alternate" hreflang="fr" href="https://fourways-game.com/fr/">
+<link rel="alternate" hreflang="de" href="https://fourways-game.com/de/">
+<link rel="alternate" hreflang="it" href="https://fourways-game.com/it/">
+<link rel="alternate" hreflang="pt-BR" href="https://fourways-game.com/pt/">
+<link rel="alternate" hreflang="x-default" href="https://fourways-game.com/">
+<link rel="preload" as="font" type="font/woff2" href="../fonts/big-shoulders.woff2" crossorigin>
+<link rel="preload" as="image" href="../img/hero.webp" media="(min-width: 721px)">
+<link rel="preload" as="image" href="../img/hero-sm.webp" media="(max-width: 720px)">
+<link rel="stylesheet" href="../style.css?v=20261220-sale">
+<script src="../sale.js?v=20261220" defer></script>
+<script type="application/ld+json" id="ld-game">{"@context": "https://schema.org", "@type": "VideoGame", "name": "Fourways", "url": "https://fourways-game.com/pt/", "description": "Crie um império dos transportes em Fourways para Windows e Mac. A partir de 1950, conecte cidades por rodovias, ferrovias, mar e ar.", "image": "https://fourways-game.com/img/og.jpg", "screenshot": ["https://fourways-game.com/img/hero.webp", "https://fourways-game.com/img/world-day.webp", "https://fourways-game.com/img/world-night.webp", "https://fourways-game.com/img/bridges.webp", "https://fourways-game.com/img/freight.webp", "https://fourways-game.com/img/interface.webp", "https://fourways-game.com/img/streets.webp"], "genre": ["Simulation", "Strategy", "Tycoon"], "gamePlatform": ["PC", "Mac"], "operatingSystem": "Windows, macOS", "applicationCategory": "Game", "playMode": "SinglePlayer", "inLanguage": ["en", "es", "ca", "fr", "de", "it", "pt-BR"]}</script>
+<script type="application/ld+json" id="ld-faq">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "O Fourways é grátis?", "acceptedAnswer": {"@type": "Answer", "text": "A demo de 30 minutos é grátis. Compre o jogo completo no itch.io por US$ 9,99 e continue sua partida. Uma única compra inclui as versões para Windows e Mac."}}, {"@type": "Question", "name": "O que eu preciso para jogar?", "acceptedAnswer": {"@type": "Answer", "text": "Um PC com Windows (o instalador não pede permissão de administrador) ou um Mac com chip Intel ou Apple Silicon. Jogue com mouse, touchpad ou um controle de Xbox ou PlayStation."}}, {"@type": "Question", "name": "É parecido com Transport Tycoon ou OpenTTD?", "acceptedAnswer": {"@type": "Answer", "text": "Sim, na essência: você constrói rotas por estrada, ferrovia, mar e ar num mapa quadriculado e leva passageiros, correio e carga entre cidades e indústrias. O Fourways acrescenta iluminação em tempo real, estações do ano e clima, cinco eras que mudam as cadeias produtivas e empresas rivais que montam suas próprias redes."}}, {"@type": "Question", "name": "O jogo tem tutorial?", "acceptedAnswer": {"@type": "Answer", "text": "Sim. A visita guiada ajuda você a montar sua primeira linha de ônibus em cerca de cinco minutos. Para montar sua primeira rota de trem, pressione H e abra o guia do jogador ."}}, {"@type": "Question", "name": "Em quais idiomas ele está disponível?", "acceptedAnswer": {"@type": "Answer", "text": "Inglês, espanhol, catalão, francês, alemão, italiano e português do Brasil. Troque em Configurações quando quiser."}}, {"@type": "Question", "name": "Posso criar mods?", "acceptedAnswer": {"@type": "Answer", "text": "Os mods exigem o jogo completo. Crie seu primeiro mod com a locomotiva de exemplo ou consulte a referência sobre veículos, mapas, traduções e scripts de jogo."}}]}</script>
+<script src="../site.js?v=20261220" defer></script>
+<!-- Umami (self-hosted, no cookies). Counts only the published site, not local previews. -->
+<script defer src="https://analytics.neptrino.com/script.js" data-website-id="96a6ace5-060e-4a0f-bef4-261feb80c0c0" data-domains="fourways-game.com,www.fourways-game.com"></script>
+<script type="application/json" id="i18n">{"version": "Demo grátis %s", "versionMac": "Demo grátis %s para Mac", "versionWin": "Demo grátis %s para Windows", "installer": "Instalador · %s", "macApp": "Intel e Apple Silicon · %s", "play": "Reproduzir o vídeo", "pause": "Pausar o vídeo", "connect": "Ligar por trilhos", "stations": "Estação de trem", "buy": "Trens", "paid": "Primeira entrega", "turn": "Ver %s em 360°", "loadingModel": "Carregando vistas…", "noModel": "Apenas a imagem estática está disponível.", "retryVideo": "Recarregar vídeo", "retryImage": "Recarregar imagem"}</script>
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="#top" translate="no"><img src="../icon.svg" alt="" width="34" height="34"><span>Fourways</span></a>
+    <nav aria-label="Seções">
+      <a href="#how">Como se joga</a>
+      <a href="#world">O mundo</a>
+      <a href="#features">Recursos</a>
+      <a href="#fleet">A frota</a>
+      <a href="#eras">Eras</a>
+      <a href="guide/" data-local data-umami-event="guide-nav">Guia do jogador</a>
+      <a class="nav-mods" href="mods/" data-local>Mods</a>
+      <a class="btn btn-sm" href="#download">Demo</a>
+      <details class="lang">
+        <summary aria-label="Idioma"><span translate="no" data-lang-code>PT</span></summary>
+        <ul translate="no">
+          <li><a href="../" hreflang="en" lang="en" data-lang="en" data-umami-event="language" data-umami-event-to="en">English</a></li>
+          <li><a href="../es/" hreflang="es" lang="es" data-lang="es" data-umami-event="language" data-umami-event-to="es">Español</a></li>
+          <li><a href="../ca/" hreflang="ca" lang="ca" data-lang="ca" data-umami-event="language" data-umami-event-to="ca">Català</a></li>
+          <li><a href="../fr/" hreflang="fr" lang="fr" data-lang="fr" data-umami-event="language" data-umami-event-to="fr">Français</a></li>
+          <li><a href="../de/" hreflang="de" lang="de" data-lang="de" data-umami-event="language" data-umami-event-to="de">Deutsch</a></li>
+          <li><a href="../it/" hreflang="it" lang="it" data-lang="it" data-umami-event="language" data-umami-event-to="it">Italiano</a></li>
+          <li><a href="../pt/" hreflang="pt-BR" lang="pt-BR" data-lang="pt" data-umami-event="language" data-umami-event-to="pt" aria-current="page">Português</a></li>
+        </ul>
+      </details>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero">
+  <div class="hero-media" id="hero-media" aria-hidden="true">
+    <div class="hero-zoom">
+      <picture>
+        <source media="(max-width: 720px)" srcset="../img/hero-sm.webp">
+        <img class="hero-still" src="../img/hero.webp" alt="" width="2560" height="1440" fetchpriority="high">
+      </picture>
+    </div>
+    <div class="hero-clouds"></div>
+    <div class="hero-glow"></div>
+    <div class="hero-grain"></div>
+  </div>
+  <div class="hero-shade"></div>
+  <div class="wrap hero-in">
+    <a class="chip" href="https://neptrino.itch.io/fourways?utm_source=fourways-game.com&amp;utm_medium=website&amp;utm_content=hero" data-umami-event="itch-hero"><span class="sale-badge" hidden>−60%</span> <span class="chip-dot"></span><span>Comprar no itch.io · <span data-sale-price="US$ 3,99">US$ 9,99</span></span><span aria-hidden="true">↗</span></a>
+    <h1 class="logo"><span class="sr">Fourways, um jogo tycoon de transporte</span><span aria-hidden="true" translate="no">Four<em>ways</em></span></h1>
+    <p class="tagline">Crie seu império dos transportes.</p>
+    <p class="lede">É 1950. Comece com um ônibus entre duas vilas ou um trem carregado de carvão. Reinvista os lucros em novas rotas por rodovias, ferrovias, mar e ar. Veja as vilas que você conecta virarem cidades.</p>
+    <div class="cta-row">
+      <a class="btn btn-big" id="cta-main" data-umami-event="download-hero" href="https://github.com/Neptrino/Fourways-game/releases/latest">
+        <svg class="btn-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 20h16" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span><span class="btn-label">Baixar demo</span><span class="btn-sub" data-version-line>Demo grátis · Windows e Mac</span></span>
+      </a>
+      <a class="btn btn-ghost" href="#trailer" data-umami-event="watch-trailer-nav">Assista ao trailer</a>
+    </div>
+  </div>
+  <a class="scroll-cue" href="#trailer" aria-label="Rolar para baixo"><span></span></a>
+</section>
+
+<div class="ticker" id="ticker" aria-label="Em resumo">
+  <div class="ticker-track">
+    <ul>
+      <li>Estrada</li><li>Ferrovia</li><li>Mar</li><li>Ar</li><li>Cinco eras, de 1950 a 2010</li><li>45 veículos</li>
+      <li>Empresas rivais</li><li>Dia e noite</li><li>Quatro estações</li><li>Tempestades</li><li>Mods</li><li>Sete idiomas</li>
+    </ul>
+    <ul aria-hidden="true">
+      <li>Estrada</li><li>Ferrovia</li><li>Mar</li><li>Ar</li><li>Cinco eras, de 1950 a 2010</li><li>45 veículos</li>
+      <li>Empresas rivais</li><li>Dia e noite</li><li>Quatro estações</li><li>Tempestades</li><li>Mods</li><li>Sete idiomas</li>
+    </ul>
+  </div>
+</div>
+
+<section id="trailer" class="trailer">
+  <div class="wrap">
+    <div class="section-head" data-reveal>
+      <p class="kicker">Trailer</p>
+      <h2>De um trem a um império dos transportes.</h2>
+      <p>Seu primeiro trem leva carvão a uma usina elétrica. Onde você vai investir os lucros? Coloque ônibus nas ruas, atravesse a baía de balsa ou abra seu primeiro aeroporto.</p>
+    </div>
+    <div class="trailer-screen" data-reveal>
+      <a class="trailer-launch" href="../video/gameplay-trailer.mp4?v=20261217d" data-trailer aria-label="Reproduzir o trailer de Fourways">
+        <picture>
+          <source media="(max-width: 720px)" srcset="../img/gameplay-trailer-sm.webp?v=20261217d">
+          <img src="../img/gameplay-trailer.webp?v=20261217d" alt="Um trem a vapor cruza um viaduto de pedra ao amanhecer" width="1920" height="1080" loading="lazy">
+        </picture>
+        <span class="trailer-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m9 5 11 7-11 7z" fill="currentColor"/></svg></span>
+        <span class="trailer-caption">Reproduzir trailer</span>
+      </a>
+    </div>
+    <div class="trailer-footer" data-reveal>
+      <p>58 segundos · Legendas em inglês</p>
+      <a class="btn btn-sm" href="#download" data-umami-event="download-trailer">Baixar demo</a>
+    </div>
+  </div>
+</section>
+
+<section id="how" class="how">
+  <div class="wrap">
+    <div class="section-head" data-reveal>
+      <p class="kicker">Como se joga</p>
+      <h2>Você comanda uma empresa de transportes.</h2>
+      <p>Construa estradas, trilhos, docas e pistas. Compre veículos e decida onde cada um vai parar. Receba por levar passageiros, correio e cargas ao destino e use o dinheiro para abrir mais rotas. Veja como montar a primeira rota para transportar carvão.</p>
+    </div>
+    <div class="player" data-reveal>
+      <div class="player-screen">
+        <video id="howto-video" src="../video/play-connect.mp4" controls muted playsinline loading="lazy" preload="none" poster="../img/play-connect.webp" aria-label="Trecho do jogo"></video>
+        <span class="player-clip-label" id="howto-label">Ligar por trilhos</span>
+        <button class="player-full" type="button" aria-label="Tela cheia" aria-controls="howto-video" hidden>
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg>
+        </button>
+        <button class="player-toggle" type="button" id="howto-toggle" aria-label="Pausar" hidden><span></span></button>
+      </div>
+      <ol class="player-steps" aria-label="Passos">
+        <li><a href="../video/play-connect.mp4" data-clip="connect" data-umami-event="how-step" data-umami-event-step="connect"><span class="step-n">1</span><span class="step-t"><strong>Construa os trilhos</strong>Em Ferrovia, escolha Ligar por trilhos. Clique perto da mina e leve o ponteiro até a usina. Você vai ver o trajeto e o preço. Clique para construir.</span><i></i></a></li>
+        <li><a href="../video/play-stations.mp4" data-clip="stations" data-umami-event="how-step" data-umami-event-step="stations"><span class="step-n">2</span><span class="step-t"><strong>Construa uma estação em cada ponta</strong>Arraste ao longo dos trilhos para construir a plataforma. Use a área azul para posicionar uma estação onde você possa carregar carvão na mina e outra onde possa entregá-lo na usina.</span><i></i></a></li>
+        <li><a href="../video/play-buy.mp4" data-clip="buy" data-umami-event="how-step" data-umami-event-step="buy"><span class="step-n">3</span><span class="step-t"><strong>Construa um depósito e compre um trem</strong>Vire a entrada para os trilhos. Aperte B, selecione Trens e Carvão e clique em Escolher no mapa. Marque a estação da mina e depois a da usina. Clique em Pronto e compre o trem.</span><i></i></a></li>
+        <li><a href="../video/play-paid.mp4" data-clip="paid" data-umami-event="how-step" data-umami-event-step="paid"><span class="step-n">4</span><span class="step-t"><strong>Receba pela entrega</strong>O trem carrega carvão na mina e leva até a usina. Quanto mais longe você leva e menos demora, mais ganha.</span><i></i></a></li>
+      </ol>
+    </div>
+    <p class="how-then" data-reveal><strong>Amplie sua rede.</strong> As cidades que você conecta crescem e as indústrias abrem e fecham. Ao longo de cinco eras chegam aviões a jato, barcos rápidos e trens elétricos. Outras empresas disputam as mesmas cargas.</p>
+  </div>
+</section>
+
+<section class="stats" aria-label="Em números">
+  <div class="wrap stats-in">
+    <div data-reveal><strong>4</strong><span>formas de transporte: estrada, ferrovia, mar e ar</span></div>
+    <div data-reveal><strong>5</strong><span>eras, de 1950 até a era verde</span></div>
+    <div data-reveal><a href="#fleet"><strong>45</strong><span>veículos, do vapor ao supersônico</span></a></div>
+    <div data-reveal><strong>7</strong><span>idiomas, no jogo e nesta página</span></div>
+    <div data-reveal><strong>17</strong><span>tipos de carga, de passageiros a jornais</span></div>
+  </div>
+</section>
+
+<section id="fans" class="fans">
+  <div class="wrap">
+    <div class="fans-in" data-reveal>
+      <p class="kicker">Para fãs de Transport Tycoon</p>
+      <h2>No espírito de Transport Tycoon e OpenTTD.</h2>
+      <p>Se você cresceu jogando Transport Tycoon Deluxe, ou ainda joga OpenTTD, vai saber se virar: um mapa quadriculado, estradas, ferrovias, docas e aeroportos, indústrias que abastecem umas às outras e empresas rivais no mesmo mapa. O Fourways mantém tudo isso e traz o que os clássicos nunca tiveram: luz em tempo real do amanhecer à noite, estações do ano e clima, cidades que mudam com as eras, uma primeira linha guiada e uma lista de tudo o que travou.</p>
+      <p>Fãs das ferrovias de Railroad Tycoon, das eras de Transport Fever ou das linhas organizadas de Mini Metro também vão se sentir em casa.</p>
+    </div>
+  </div>
+</section>
+
+<section id="world" class="world">
+  <div class="wrap">
+    <div class="section-head" data-reveal>
+      <p class="kicker">Um mundo, a qualquer hora</p>
+      <h2>As estações passam.<br>As luzes se acendem.</h2>
+      <p>Iluminação em tempo real, ciclo de dia e noite, quatro estações e um clima que muda. Mesma cidade, mesmo trânsito do dia: escolha um momento.</p>
+    </div>
+  </div>
+  <div class="switcher" data-reveal>
+    <div class="switch-stage" id="stage">
+      <img class="on" src="../img/world-day.webp" alt="A cidade num dia de verão" width="1600" height="900" data-key="day" loading="lazy">
+      <p class="switch-label" id="switch-label" aria-hidden="true">Dia de verão</p>
+    </div>
+    <div class="switch-tabs" role="group" aria-label="Hora e clima">
+      <a href="../img/world-day.webp" data-key="day" data-alt="A cidade num dia de verão">Dia de verão</a>
+      <a href="../video/dusk.mp4" data-key="dusk" data-alt="A cidade da tarde para a noite, com janelas e postes se acendendo">Do dia à noite</a>
+      <a href="../img/world-night.webp" data-key="night" data-alt="A cidade à noite, com postes e janelas acesas">Noite</a>
+      <a href="../img/world-autumn.webp" data-key="autumn" data-alt="A cidade no outono, com as árvores ficando cor de laranja">Outono</a>
+      <a href="../img/world-winter.webp" data-key="winter" data-alt="A cidade no inverno, com árvores sem folhas e o chão claro">Inverno</a>
+      <a href="../img/world-mist.webp" data-key="mist" data-alt="A cidade na neblina da manhã">Neblina</a>
+      <a href="../img/world-rainbow.webp" data-key="rainbow" data-alt="Um arco-íris sobre a cidade depois da chuva">Arco-íris</a>
+      <a href="../video/storm.mp4" data-key="storm" data-alt="A cidade sob uma tempestade, com a chuva varrendo as ruas">Tempestade</a>
+    </div>
+  </div>
+</section>
+
+<section id="features" class="features">
+  <div class="wrap">
+
+    <div class="section-head" data-reveal>
+      <p class="kicker">O que você vai construir</p>
+      <h2>De uma parada de ônibus a um país inteiro em&nbsp;movimento.</h2>
+    </div>
+
+    <article class="feature" data-reveal>
+      <figure><a class="zoom" href="../img/interchange-rail.webp" aria-label="Ampliar imagem"><img src="../img/interchange-rail.webp" alt="Um ônibus e um trem de passageiros se encontram na estação Westbridge Central ao anoitecer" width="1600" height="900" loading="lazy" decoding="async"></a></figure>
+      <div class="feature-text">
+        <span class="num" aria-hidden="true">01</span>
+        <p class="kicker">Estrada · Ferrovia · Mar · Ar</p>
+        <h3>Trace uma linha, e ela já funciona.</h3>
+        <p>Ônibus e caminhões, do trem a vapor ao de alta velocidade, balsas e cargueiros, do avião a hélice ao jumbo. A ferramenta Ligar encontra a melhor estrada ou trilho entre dois pontos, com diagonais, pontes e túneis, e mostra o preço antes de você construir.</p>
+        <ul>
+          <li>Conecte ônibus, trens, navios e aviões em um só terminal</li>
+          <li>Trens mistos: cada vagão descarrega onde sua carga é aceita</li>
+          <li>Fiação aérea para locomotivas elétricas</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="feature flip" data-reveal>
+      <figure><a class="zoom" href="../img/bridges.webp" aria-label="Ampliar imagem"><img src="../img/bridges.webp" alt="Um viaduto de pedra, um arco de aço e uma ponte pênsil vermelha atravessando um rio" width="1600" height="900" loading="lazy"></a></figure>
+      <div class="feature-text">
+        <span class="num" aria-hidden="true">02</span>
+        <p class="kicker">Pontes e túneis</p>
+        <h3>Cinco tipos de ponte. Túneis para o resto.</h3>
+        <p>Vigas de concreto para um riacho, viadutos de pedra e treliças de aço para um vale, arcos de aço e pontes pênseis quando as décadas permitirem. Morros íngremes demais ganham um túnel com bocas de pedra.</p>
+      </div>
+    </article>
+
+    <article class="feature" data-reveal>
+      <figure><a class="zoom" href="../img/freight.webp" aria-label="Ampliar imagem"><img src="../img/freight.webp" alt="Um trem de carga recebe grãos ao lado de um celeiro vermelho, de silos e de uma estufa" width="1600" height="900" loading="lazy"></a></figure>
+      <div class="feature-text">
+        <span class="num" aria-hidden="true">03</span>
+        <p class="kicker">Cadeias produtivas</p>
+        <h3>Carvão vira energia. Madeira vira jornal. Aço vira carro.</h3>
+        <p>Minas, fazendas, poços, fábricas e usinas passam a carga adiante. As indústrias contratam trabalhadores das cidades vizinhas, então levar gente até o portão aumenta a produção. Deixe uma sem atendimento por muito tempo e ela pode fechar.</p>
+      </div>
+    </article>
+
+    <article class="feature flip" data-reveal>
+      <figure><div class="zoom"><span class="clip-tag">Time-lapse</span><video class="clip" muted loop playsinline loading="lazy" preload="none" poster="../video/town.webp" src="../video/town.mp4" controls aria-label="Em vinte anos, novas ruas e prédios residenciais se espalham para além do centro histórico de Glenmouth"></video></div></figure>
+      <div class="feature-text">
+        <span class="num" aria-hidden="true">04</span>
+        <p class="kicker">Cidades vivas</p>
+        <h3>Um bom serviço faz a cidade crescer.</h3>
+        <p>As casas seguem os empregos, as lojas seguem os moradores. Estações movimentadas valorizam o terreno, e terrenos valorizados atraem prédios de apartamentos e torres de escritórios. Cidades maiores ganham cinemas, museus, parques de diversões e estádios, e o público paga tarifa turística.</p>
+        <ul>
+          <li>Prefeituras que lembram o que você demoliu</li>
+          <li>Quarteirões planejados e velhas ruas sinuosas</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="feature" data-reveal>
+      <figure><a class="zoom" href="../img/interchange-port.webp" aria-label="Ampliar imagem"><img src="../img/interchange-port.webp" alt="Um navio porta-contêineres ao lado de um guindaste no cais e de um trem de carga" width="1600" height="900" loading="lazy" decoding="async"></a></figure>
+      <div class="feature-text">
+        <span class="num" aria-hidden="true">05</span>
+        <p class="kicker">Portos e aeroportos</p>
+        <h3>Atravesse o mar.</h3>
+        <p>Docas na costa, navios que acham sozinhos o caminho pelo mar, aeroportos onde aviões decolam, voam e pousam. Estações construídas lado a lado se unem, então um só terminal pode atender trem, estrada, mar e ar.</p>
+      </div>
+    </article>
+
+    <article class="feature flip" data-reveal>
+      <figure><a class="zoom" href="../img/interface.webp" aria-label="Ampliar imagem"><img src="../img/interface.webp" alt="A interface do jogo: barra superior, barra de ferramentas, minimapa e nomes das estações sobre a cidade" width="1600" height="900" loading="lazy"></a></figure>
+      <div class="feature-text">
+        <span class="num" aria-hidden="true">06</span>
+        <p class="kicker">Uma interface que ajuda</p>
+        <h3>Veja o que travou e resolva com um clique.</h3>
+        <p>A lista de Problemas reúne cada veículo perdido, estação lotada e prefeitura insatisfeita, cada um com um botão que leva à solução. Fichas ao passar o ponteiro, camadas do mapa, linhas com nome que espaçam os veículos por igual e um desfazer para as suas últimas 20 construções, com reembolso total.</p>
+      </div>
+    </article>
+
+    <article class="feature" data-reveal>
+      <figure><a class="zoom" href="../img/streets.webp" aria-label="Ampliar imagem"><img src="../img/streets.webp" alt="Um ônibus articulado faz uma curva ao lado de uma feira e de uma fila de passageiros" width="1600" height="900" loading="lazy"></a></figure>
+      <div class="feature-text">
+        <span class="num" aria-hidden="true">07</span>
+        <p class="kicker">Empresas de transporte rivais</p>
+        <h3>Concorrentes que planejam como você.</h3>
+        <p>Empresas controladas pela IA, em três níveis de habilidade, constroem redes de ônibus, caminhões e trens e, quando têm dinheiro, partem para o mar e o ar. Elas disputam as indústrias que você atende mal e desmontam as rotas que nunca dão lucro.</p>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<section id="fleet" class="fleet-sec">
+  <div class="wrap">
+    <div class="section-head" data-reveal>
+      <p class="kicker">A frota</p>
+      <h2>45 veículos, do vapor ao supersônico.</h2>
+      <p>Da locomotiva a vapor Kestrel ao avião de passageiros Aurora H2, todos os modelos vêm diretamente do jogo.</p>
+    </div>
+    <p class="fleet-tip" hidden>Escolha um veículo para vê-lo de todos os ângulos.</p>
+    <!-- fleet:start -->
+    <div class="fleet" data-reveal>
+      <div class="fleet-tabs" role="tablist" aria-label="Tipos de veículo">
+        <button role="tab" id="fleet-tab-road" aria-controls="fleet-road" aria-selected="false">Estrada</button>
+        <button role="tab" id="fleet-tab-rail" aria-controls="fleet-rail" aria-selected="true">Ferrovia</button>
+        <button role="tab" id="fleet-tab-water" aria-controls="fleet-water" aria-selected="false">Mar</button>
+        <button role="tab" id="fleet-tab-air" aria-controls="fleet-air" aria-selected="false">Ar</button>
+      </div>
+      <ul class="fleet-strip" id="fleet-road" role="tabpanel" aria-labelledby="fleet-tab-road" translate="no" hidden>
+        <li class="fleet-card"><img src="../img/fleet/truck.webp" alt="Atlas Hauler" width="620" height="520" loading="lazy" decoding="async"><span class="fleet-name">Atlas Hauler</span><span class="fleet-meta">1950 · 90 km/h</span></li>
+        <li class="fleet-card"><img src="../img/fleet/bus.webp" alt="Comet City Bus" width="643" height="520" loading="lazy" decoding="async"><span class="fleet-name">Comet City Bus</span><span class="fleet-meta">1950 · 90 km/h</span></li>
+        <li class="fleet-card"><img src="../img/fleet/ddbus.webp" alt="Comet Double-Decker" width="510" height="520" loading="lazy" decoding="async"><span class="fleet-name">Comet Double-Decker</span><span class="fleet-meta">1956 · 84 km/h</span></li>
+        <li class="fleet-card"><img src="../img/fleet/truck2.webp" alt="Atlas Hauler Mk II" width="614" height="520" loading="lazy" decoding="async"><span class="fleet-name">Atlas Hauler Mk II</span><span class="fleet-meta">1964 · 117 km/h</span></li>
+        <li class="fleet-card"><img src="../img/fleet/bus2.webp" alt="Comet Coach" width="617" height="520" loading="lazy" decoding="async"><span class="fleet-name">Comet Coach</span><span class="fleet-meta">1968 · 120 km/h</span></li>
+        <li class="fleet-card"><img src="../img/fleet/artbus.webp" alt="Comet Articulated" width="678" height="520" loading="lazy" decoding="async"><span class="fleet-name">Comet Articulated</span><span class="fleet-meta">1980 · 108 km/h</span></li>
+        <li class="fleet-card"><img src="../img/fleet/truck3.webp" alt="Atlas Hauler Mk III" width="611" height="520" loading="lazy" decoding="async"><span class="fleet-name">Atlas Hauler Mk III</span><span class="fleet-meta">1986 · 138 km/h</span></li>
+        <li class="fleet-card"><img src="../img/fleet/roadtrain.webp" alt="Titan Road Train" width="669" height="520" loading="lazy" decoding="async"><span class="fleet-name">Titan Road Train</span><span class="fleet-meta">1994 · 108 km/h</span></li>
+        <li class="fleet-card"><img src="../img/fleet/cartruck.webp" alt="Atlas Car Transporter" width="571" height="520" loading="lazy" decoding="async"><span class="fleet-name">Atlas Car Transporter</span><span class="fleet-meta">1995 · 132 km/h</span></li>
+        <li class="fleet-card"><img src="../img/fleet/ebus.webp" alt="Volt Electric Bus" width="626" height="520" loading="lazy" decoding="async"><span class="fleet-name">Volt Electric Bus</span><span class="fleet-meta">2010 · 129 km/h</span></li>
+        <li class="fleet-card"><img src="../img/fleet/etruck.webp" alt="Volt Electric Truck" width="594" height="520" loading="lazy" decoding="async"><span class="fleet-name">Volt Electric Truck</span><span class="fleet-meta">2016 · 126 km/h</span></li>
+      </ul>
+      <ul class="fleet-strip" id="fleet-rail" role="tabpanel" aria-labelledby="fleet-tab-rail" translate="no">
+        <li class="fleet-card"><img src="../img/fleet/tank.webp" alt="Brigand Tank Engine" width="900" height="477" loading="lazy" decoding="async"><span class="fleet-name">Brigand Tank Engine</span><span class="fleet-meta">1950 · 81 km/h</span></li>
+        <li class="fleet-card"><img src="../img/fleet/steam.webp" alt="Kestrel Steam" width="900" height="488" loading="lazy" decoding="async"><span class="fleet-name">Kestrel Steam</span><span class="fleet-meta">1950 · 99 km/h</span></li>
+        <li class="fleet-card"><img src="../img/fleet/mogul.webp" alt="Highland Mogul" width="900" height="485" loading="lazy" decoding="async"><span class="fleet-name">Highland Mogul</span><span class="fleet-meta">1954 · 108 km/h</span></li>
+        <li class="fleet-card"><img src="../img/fleet/diesel.webp" alt="Meridian Diesel" width="900" height="476" loading="lazy" decoding="async"><span class="fleet-name">Meridian Diesel</span><span class="fleet-meta">1960 · 147 km/h</span></li>
+        <li class="fleet-card"><img src="../img/fleet/railcar.webp" alt="Sparrow Railcar" width="900" height="477" loading="lazy" decoding="async"><span class="fleet-name">Sparrow Railcar</span><span class="fleet-meta">1966 · 168 km/h</span></li>
+        <li class="fleet-card"><img src="../img/fleet/express.webp" alt="Vanguard Express" width="900" height="475" loading="lazy" decoding="async"><span class="fleet-name">Vanguard Express</span><span class="fleet-meta">1975 · 204 km/h</span></li>
+        <li class="fleet-card"><img src="../img/fleet/heavydiesel.webp" alt="Ironclad Freight Diesel" width="900" height="476" loading="lazy" decoding="async"><span class="fleet-name">Ironclad Freight Diesel</span><span class="fleet-meta">1979 · 162 km/h</span></li>
+        <li class="fleet-card"><img src="../img/fleet/electric.webp" alt="Aurora Electric" width="900" height="480" loading="lazy" decoding="async"><span class="fleet-name">Aurora Electric</span><span class="fleet-meta">1985 · 245 km/h</span></li>
+        <li class="fleet-card"><img src="../img/fleet/hst.webp" alt="Swift High-Speed" width="900" height="445" loading="lazy" decoding="async"><span class="fleet-name">Swift High-Speed</span><span class="fleet-meta">1995 · 315 km/h</span></li>
+        <li class="fleet-card"><img src="../img/fleet/tilting.webp" alt="Swallow Tilting Express" width="900" height="460" loading="lazy" decoding="async"><span class="fleet-name">Swallow Tilting Express</span><span class="fleet-meta">2003 · 264 km/h</span></li>
+        <li class="fleet-card"><img src="../img/fleet/hydrogen.webp" alt="Zephyr Hydrogen" width="900" height="466" loading="lazy" decoding="async"><span class="fleet-name">Zephyr Hydrogen</span><span class="fleet-meta">2022 · 240 km/h</span></li>
+        <li class="fleet-card"><img src="../img/fleet/efreight.webp" alt="Tempest Electric Freight" width="900" height="483" loading="lazy" decoding="async"><span class="fleet-name">Tempest Electric Freight</span><span class="fleet-meta">2024 · 222 km/h</span></li>
+      </ul>
+      <ul class="fleet-strip" id="fleet-water" role="tabpanel" aria-labelledby="fleet-tab-water" translate="no" hidden>
+        <li class="fleet-card"><img src="../img/fleet/ferry.webp" alt="Gull Ferry" width="602" height="520" loading="lazy" decoding="async"><span class="fleet-name">Gull Ferry</span><span class="fleet-meta">1950 · 69 km/h</span></li>
+        <li class="fleet-card"><img src="../img/fleet/tanker.webp" alt="Petrel Tanker" width="600" height="520" loading="lazy" decoding="async"><span class="fleet-name">Petrel Tanker</span><span class="fleet-meta">1950 · 63 km/h</span></li>
+        <li class="fleet-card"><img src="../img/fleet/freighter.webp" alt="Tern Freighter" width="585" height="520" loading="lazy" decoding="async"><span class="fleet-name">Tern Freighter</span><span class="fleet-meta">1950 · 60 km/h</span></li>
+        <li class="fleet-card"><img src="../img/fleet/liner.webp" alt="Majestic Liner" width="638" height="520" loading="lazy" decoding="async"><span class="fleet-name">Majestic Liner</span><span class="fleet-meta">1958 · 78 km/h</span></li>
+        <li class="fleet-card"><img src="../img/fleet/hydrofoil.webp" alt="Skimmer Hydrofoil" width="736" height="520" loading="lazy" decoding="async"><span class="fleet-name">Skimmer Hydrofoil</span><span class="fleet-meta">1972 · 138 km/h</span></li>
+        <li class="fleet-card"><img src="../img/fleet/container.webp" alt="Atlas Box Carrier" width="525" height="520" loading="lazy" decoding="async"><span class="fleet-name">Atlas Box Carrier</span><span class="fleet-meta">1980 · 87 km/h</span></li>
+        <li class="fleet-card"><img src="../img/fleet/bulker.webp" alt="Granite Bulk Carrier" width="630" height="520" loading="lazy" decoding="async"><span class="fleet-name">Granite Bulk Carrier</span><span class="fleet-meta">1992 · 78 km/h</span></li>
+        <li class="fleet-card"><img src="../img/fleet/eferry.webp" alt="Ripple Electric Ferry" width="731" height="520" loading="lazy" decoding="async"><span class="fleet-name">Ripple Electric Ferry</span><span class="fleet-meta">2020 · 117 km/h</span></li>
+      </ul>
+      <ul class="fleet-strip" id="fleet-air" role="tabpanel" aria-labelledby="fleet-tab-air" translate="no" hidden>
+        <li class="fleet-card"><img src="../img/fleet/mailplane.webp" alt="Petrel Mailplane" width="900" height="495" loading="lazy" decoding="async"><span class="fleet-name">Petrel Mailplane</span><span class="fleet-meta">1950 · 225 km/h</span></li>
+        <li class="fleet-card"><img src="../img/fleet/prop.webp" alt="Skylark Prop" width="792" height="520" loading="lazy" decoding="async"><span class="fleet-name">Skylark Prop</span><span class="fleet-meta">1950 · 255 km/h</span></li>
+        <li class="fleet-card"><img src="../img/fleet/cargoprop.webp" alt="Stork Cargo Prop" width="900" height="505" loading="lazy" decoding="async"><span class="fleet-name">Stork Cargo Prop</span><span class="fleet-meta">1958 · 245 km/h</span></li>
+        <li class="fleet-card"><img src="../img/fleet/jet.webp" alt="Albatross Jet" width="735" height="520" loading="lazy" decoding="async"><span class="fleet-name">Albatross Jet</span><span class="fleet-meta">1962 · 450 km/h</span></li>
+        <li class="fleet-card"><img src="../img/fleet/turboprop.webp" alt="Kittiwake Turboprop" width="777" height="520" loading="lazy" decoding="async"><span class="fleet-name">Kittiwake Turboprop</span><span class="fleet-meta">1968 · 330 km/h</span></li>
+        <li class="fleet-card"><img src="../img/fleet/cargoplane.webp" alt="Pelican Freighter" width="745" height="520" loading="lazy" decoding="async"><span class="fleet-name">Pelican Freighter</span><span class="fleet-meta">1975 · 390 km/h</span></li>
+        <li class="fleet-card"><img src="../img/fleet/supersonic.webp" alt="Arrow Supersonic" width="636" height="520" loading="lazy" decoding="async"><span class="fleet-name">Arrow Supersonic</span><span class="fleet-meta">1977 · 840 km/h</span></li>
+        <li class="fleet-card"><img src="../img/fleet/jumbo.webp" alt="Condor Jumbo" width="775" height="520" loading="lazy" decoding="async"><span class="fleet-name">Condor Jumbo</span><span class="fleet-meta">1978 · 510 km/h</span></li>
+        <li class="fleet-card"><img src="../img/fleet/widebody.webp" alt="Osprey Widebody" width="726" height="520" loading="lazy" decoding="async"><span class="fleet-name">Osprey Widebody</span><span class="fleet-meta">1984 · 495 km/h</span></li>
+        <li class="fleet-card"><img src="../img/fleet/narrowbody.webp" alt="Falcon Narrowbody" width="711" height="520" loading="lazy" decoding="async"><span class="fleet-name">Falcon Narrowbody</span><span class="fleet-meta">1989 · 465 km/h</span></li>
+        <li class="fleet-card"><img src="../img/fleet/regional.webp" alt="Swift Regional Jet" width="662" height="520" loading="lazy" decoding="async"><span class="fleet-name">Swift Regional Jet</span><span class="fleet-meta">1996 · 480 km/h</span></li>
+        <li class="fleet-card"><img src="../img/fleet/superjumbo.webp" alt="Leviathan Double-Deck" width="734" height="520" loading="lazy" decoding="async"><span class="fleet-name">Leviathan Double-Deck</span><span class="fleet-meta">2007 · 510 km/h</span></li>
+        <li class="fleet-card"><img src="../img/fleet/eplane.webp" alt="Breeze Electric Commuter" width="900" height="519" loading="lazy" decoding="async"><span class="fleet-name">Breeze Electric Commuter</span><span class="fleet-meta">2030 · 285 km/h</span></li>
+        <li class="fleet-card"><img src="../img/fleet/h2liner.webp" alt="Aurora H2 Airliner" width="780" height="520" loading="lazy" decoding="async"><span class="fleet-name">Aurora H2 Airliner</span><span class="fleet-meta">2038 · 480 km/h</span></li>
+      </ul>
+    </div>
+    <!-- fleet:end -->
+  </div>
+</section>
+
+<section id="eras" class="eras">
+  <div class="wrap">
+    <div class="section-head" data-reveal>
+      <p class="kicker">Cinco eras</p>
+      <h2>O mapa não para de mudar.</h2>
+      <p>Cada era traz novos veículos e edifícios e reescreve as cadeias produtivas.</p>
+    </div>
+  </div>
+  <ol class="timeline">
+    <li class="e1" data-reveal><span class="year">1950</span><h4>Pós-guerra</h4><p>Vapor, ônibus e as primeiras cadeias: carvão, madeira, grãos, petróleo, ferro.</p></li>
+    <li class="e2" data-reveal><span class="year">1965</span><h4>Era do jato</h4><p>Jatos e diesel. Refinarias fazem plásticos; usinas elétricas também queimam petróleo.</p></li>
+    <li class="e3" data-reveal><span class="year">1980</span><h4>Fim de século</h4><p>Toda casa produz resíduos, e as usinas de reciclagem os transformam em mercadorias.</p></li>
+    <li class="e4" data-reveal><span class="year">1995</span><h4>Era da informação</h4><p>Componentes eletrônicos que perdem valor em poucos dias, fábricas de carros que precisam de três materiais e torres de escritórios.</p></li>
+    <li class="e5" data-reveal><span class="year">2010</span><h4>Era verde</h4><p>O carvão perde força, surgem parques eólicos, chegam caminhões, balsas e aviões elétricos.</p></li>
+  </ol>
+</section>
+
+<section id="download" class="download">
+  <div class="download-bg" aria-hidden="true">
+    <img src="../img/world-dusk.webp" alt="" width="1600" height="900" loading="lazy">
+  </div>
+  <div class="wrap download-in">
+    <p class="kicker" data-version-line>Demo grátis</p>
+    <h2 class="huge">Sua rede<br>começa aqui.</h2>
+    <p class="dl-lede">Jogue a demo grátis por 30 minutos no total neste dispositivo. Pausar interrompe a contagem. Comece em 1950 com oito modelos de veículos e tecnologia do pós-guerra em um mapa de 128 × 128.</p>
+    <div class="dl-grid">
+      <a class="dl" id="dl-win" data-umami-event="download-windows" href="https://github.com/Neptrino/Fourways-game/releases/latest">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5.5 10.5 4.4v7.1H3zm8.5-1.2L21 3v8.5h-9.5zM3 12.5h7.5v7.1L3 18.5zm8.5 0H21V21l-9.5-1.3z"/></svg>
+        <span class="dl-text"><span class="dl-name">Demo para Windows</span><span class="dl-meta" data-meta="win">Instalador, sem precisar de administrador</span></span>
+        <span class="dl-arrow" aria-hidden="true">↓</span>
+      </a>
+      <a class="dl" id="dl-mac" data-umami-event="download-mac" href="https://github.com/Neptrino/Fourways-game/releases/latest">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.4 12.6c0-2.5 2-3.7 2.1-3.8-1.2-1.7-3-1.9-3.6-2-1.5-.2-3 .9-3.8.9s-2-.9-3.3-.9C6.1 6.9 4.5 7.9 3.7 9.4c-1.8 3.1-.5 7.7 1.3 10.2.8 1.2 1.8 2.6 3.1 2.5 1.2 0 1.7-.8 3.2-.8s1.9.8 3.2.8 2.2-1.2 3-2.4c.9-1.4 1.3-2.7 1.3-2.8 0 0-2.5-1-2.5-4.3zM14 5.2c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1.1.1 2.1-.6 2.8-1.4z"/></svg>
+        <span class="dl-text"><span class="dl-name">Demo para macOS</span><span class="dl-meta" data-meta="mac">App para Intel e Apple Silicon</span></span>
+        <span class="dl-arrow" aria-hidden="true">↓</span>
+      </a>
+    </div>
+    <div class="full-game">
+      <p>Continue sua partida da demo no jogo completo.</p>
+      <a class="btn" href="https://neptrino.itch.io/fourways?utm_source=fourways-game.com&amp;utm_medium=website&amp;utm_content=download" data-umami-event="itch-download"><span class="sale-badge" hidden>−60%</span> <span>Comprar no itch.io · <span data-sale-price="US$ 3,99">US$ 9,99</span></span><span aria-hidden="true">↗</span></a>
+    </div>
+    <div class="dl-notes">
+      <p><strong>No Mac</strong>, descompacte o arquivo baixado, mova o Fourways Demo para Aplicativos e abra o jogo. A versão atual é assinada e notarizada pela Apple.</p>
+      <div class="news" id="news" hidden>
+        <h4>Novidades da versão <span data-version></span></h4>
+        <ul id="news-list"></ul>
+      </div>
+      <p class="langs">Em inglês, espanhol, catalão, francês, alemão, italiano e português do Brasil: escolha um em Configurações, quando quiser.</p>
+      <p class="all-releases"><a href="https://github.com/Neptrino/Fourways-game/releases">Todas as versões</a></p>
+    </div>
+  </div>
+</section>
+
+
+<section id="faq" class="faq">
+  <div class="wrap">
+    <div class="section-head" data-reveal>
+      <p class="kicker">Perguntas</p>
+      <h2>Bom saber.</h2>
+    </div>
+    <div class="faq-list" data-reveal>
+      <details><summary>O Fourways é grátis?</summary><p>A demo de 30 minutos é grátis. Compre o jogo completo no itch.io por <span data-sale-price="US$ 3,99">US$ 9,99</span> e continue sua partida. Uma única compra inclui as versões para Windows e Mac.</p></details>
+      <details><summary>O que eu preciso para jogar?</summary><p>Um PC com Windows (o instalador não pede permissão de administrador) ou um Mac com chip Intel ou Apple Silicon. Jogue com mouse, touchpad ou um controle de Xbox ou PlayStation.</p></details>
+      <details><summary>É parecido com Transport Tycoon ou OpenTTD?</summary><p>Sim, na essência: você constrói rotas por estrada, ferrovia, mar e ar num mapa quadriculado e leva passageiros, correio e carga entre cidades e indústrias. O Fourways acrescenta iluminação em tempo real, estações do ano e clima, cinco eras que mudam as cadeias produtivas e empresas rivais que montam suas próprias redes.</p></details>
+      <details><summary>O jogo tem tutorial?</summary><p>Sim. A visita guiada ajuda você a montar sua primeira linha de ônibus em cerca de cinco minutos. Para montar sua primeira rota de trem, pressione H e abra o <a href="guide/">guia do jogador</a>.</p></details>
+      <details><summary>Em quais idiomas ele está disponível?</summary><p>Inglês, espanhol, catalão, francês, alemão, italiano e português do Brasil. Troque em Configurações quando quiser.</p></details>
+      <details><summary>Posso criar mods?</summary><p>Os mods exigem o jogo completo. <a href="mods/" data-local>Crie seu primeiro mod</a> com a locomotiva de exemplo ou consulte a referência sobre veículos, mapas, traduções e scripts de jogo.</p></details>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <span class="brand small" translate="no"><img src="../icon.svg" alt="" width="24" height="24"><span>Fourways</span></span>
+    <span class="foot-links">
+      <a href="guide/" data-local>Guia do jogador</a>
+      <a href="mods/" data-local>Mods</a>
+      <a href="/press/">Kit de imprensa</a>
+      <a href="../privacy/">Privacidade e aviso legal</a>
+      <a class="foot-maker" href="https://neptrino.com/#apps" translate="no" data-umami-event="neptrino"><img src="../img/neptrino.png" alt="" width="22" height="22" loading="lazy"><span>Neptrino Studio</span></a>
+    </span>
+  </div>
+</footer>
+
+<dialog class="showroom" id="showroom" aria-labelledby="model-name" aria-describedby="model-meta model-hint">
+  <div class="model-head">
+    <div translate="no"><h3 id="model-name"></h3><span id="model-meta"></span></div>
+    <button class="model-close" type="button" aria-label="Fechar" autofocus>×</button>
+  </div>
+  <div class="model-stage">
+    <img alt="" draggable="false">
+    <canvas width="672" height="420" hidden aria-hidden="true"></canvas>
+  </div>
+  <div class="model-controls">
+    <button type="button" aria-label="Girar para a esquerda" disabled><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 10a8 8 0 1 1 1 7M4 4v6h6"/></svg></button>
+    <span id="model-hint" role="status">Arraste para girar</span>
+    <button type="button" aria-label="Girar para a direita" disabled><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 10a8 8 0 1 0-1 7m-1-13v6h-6"/></svg></button>
+  </div>
+</dialog>
+
+<dialog class="lightbox" id="lightbox" aria-label="Imagem">
+  <button class="lb-close" type="button" aria-label="Fechar">×</button>
+  <img alt="">
+</dialog>
+
+</body>
+</html>
