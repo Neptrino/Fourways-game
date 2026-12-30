@@ -1,0 +1,573 @@
+[
+  {
+    "id": "bus",
+    "kind": "road",
+    "last_year": 1969,
+    "name": "Comet City Bus",
+    "speed": 90,
+    "successor": "bus2",
+    "year": 1950
+  },
+  {
+    "id": "truck",
+    "kind": "road",
+    "last_year": 1971,
+    "name": "Atlas Hauler",
+    "speed": 90,
+    "successor": "truck2",
+    "year": 1950
+  },
+  {
+    "id": "minibus",
+    "kind": "road",
+    "name": "Comet Minibus",
+    "speed": 84,
+    "year": 1951
+  },
+  {
+    "id": "deliveryvan",
+    "kind": "road",
+    "name": "Atlas Delivery Van",
+    "speed": 108,
+    "year": 1952
+  },
+  {
+    "id": "tipper",
+    "kind": "road",
+    "name": "Atlas Quarry Tipper",
+    "speed": 78,
+    "year": 1955
+  },
+  {
+    "id": "ddbus",
+    "kind": "road",
+    "last_year": 1994,
+    "name": "Comet Double-Decker",
+    "speed": 84,
+    "successor": "citydeck",
+    "year": 1956
+  },
+  {
+    "id": "reefer",
+    "kind": "road",
+    "name": "Polar Cold Van",
+    "speed": 129,
+    "year": 1961
+  },
+  {
+    "id": "truck2",
+    "kind": "road",
+    "last_year": 1997,
+    "name": "Atlas Hauler Mk II",
+    "speed": 117,
+    "successor": "truck3",
+    "year": 1964
+  },
+  {
+    "id": "bowser",
+    "kind": "road",
+    "name": "Atlas Oil Bowser",
+    "speed": 96,
+    "year": 1965
+  },
+  {
+    "id": "shuttle",
+    "kind": "road",
+    "name": "Comet Village Shuttle",
+    "speed": 114,
+    "year": 1967
+  },
+  {
+    "id": "bus2",
+    "kind": "road",
+    "last_year": 2005,
+    "name": "Comet Coach",
+    "speed": 120,
+    "successor": "lowfloor",
+    "year": 1968
+  },
+  {
+    "id": "hopper",
+    "kind": "road",
+    "name": "Harvest Grain Hopper",
+    "speed": 105,
+    "year": 1969
+  },
+  {
+    "id": "logtruck",
+    "kind": "road",
+    "name": "Ridge Timber Truck",
+    "speed": 111,
+    "year": 1973
+  },
+  {
+    "id": "intercity",
+    "kind": "road",
+    "name": "Comet Intercity",
+    "speed": 147,
+    "year": 1974
+  },
+  {
+    "id": "artbus",
+    "kind": "road",
+    "last_year": 2026,
+    "name": "Comet Articulated",
+    "speed": 108,
+    "successor": "metrodeck",
+    "year": 1980
+  },
+  {
+    "id": "recycler",
+    "kind": "road",
+    "name": "Atlas Recycling Truck",
+    "speed": 102,
+    "year": 1982
+  },
+  {
+    "id": "truck3",
+    "kind": "road",
+    "name": "Atlas Hauler Mk III",
+    "speed": 138,
+    "year": 1986
+  },
+  {
+    "id": "citydeck",
+    "kind": "road",
+    "name": "Comet Cityliner",
+    "speed": 102,
+    "year": 1991
+  },
+  {
+    "id": "roadtrain",
+    "kind": "road",
+    "name": "Titan Road Train",
+    "speed": 108,
+    "year": 1994
+  },
+  {
+    "id": "cartruck",
+    "kind": "road",
+    "name": "Atlas Car Transporter",
+    "speed": 132,
+    "year": 1995
+  },
+  {
+    "id": "lowfloor",
+    "kind": "road",
+    "name": "Comet Low Floor",
+    "speed": 122,
+    "year": 2002
+  },
+  {
+    "id": "ebus",
+    "kind": "road",
+    "name": "Volt Electric Bus",
+    "speed": 129,
+    "year": 2010
+  },
+  {
+    "id": "etruck",
+    "kind": "road",
+    "name": "Volt Electric Truck",
+    "speed": 126,
+    "year": 2016
+  },
+  {
+    "id": "metrodeck",
+    "kind": "road",
+    "name": "Volt Metro Deck",
+    "speed": 120,
+    "year": 2018
+  },
+  {
+    "id": "steam",
+    "kind": "rail",
+    "last_year": 1979,
+    "name": "Kestrel Steam",
+    "speed": 99,
+    "successor": "diesel",
+    "year": 1950
+  },
+  {
+    "id": "tank",
+    "kind": "rail",
+    "last_year": 1975,
+    "name": "Brigand Tank Engine",
+    "speed": 81,
+    "successor": "diesel",
+    "year": 1950
+  },
+  {
+    "id": "pacific",
+    "kind": "rail",
+    "last_year": 1983,
+    "name": "Crown Pacific",
+    "speed": 122,
+    "successor": "suburban",
+    "year": 1953
+  },
+  {
+    "id": "mogul",
+    "kind": "rail",
+    "last_year": 1985,
+    "name": "Highland Mogul",
+    "speed": 108,
+    "successor": "heavydiesel",
+    "year": 1954
+  },
+  {
+    "id": "postrail",
+    "kind": "rail",
+    "last_year": 2024,
+    "name": "Meridian Postal Diesel",
+    "speed": 156,
+    "successor": "batteryrail",
+    "year": 1959
+  },
+  {
+    "id": "diesel",
+    "kind": "rail",
+    "last_year": 2002,
+    "name": "Meridian Diesel",
+    "speed": 147,
+    "successor": "heavydiesel",
+    "year": 1960
+  },
+  {
+    "id": "railcar",
+    "kind": "rail",
+    "name": "Sparrow Railcar",
+    "speed": 168,
+    "year": 1966
+  },
+  {
+    "id": "suburban",
+    "kind": "rail",
+    "name": "Finch Suburban Diesel",
+    "speed": 180,
+    "year": 1971
+  },
+  {
+    "id": "express",
+    "kind": "rail",
+    "name": "Vanguard Express",
+    "speed": 204,
+    "year": 1975
+  },
+  {
+    "id": "heavydiesel",
+    "kind": "rail",
+    "name": "Ironclad Freight Diesel",
+    "speed": 162,
+    "year": 1979
+  },
+  {
+    "id": "electric",
+    "kind": "rail",
+    "name": "Aurora Electric",
+    "speed": 245,
+    "year": 1985
+  },
+  {
+    "id": "metro",
+    "kind": "rail",
+    "name": "Aurora Local",
+    "speed": 225,
+    "year": 1988
+  },
+  {
+    "id": "hst",
+    "kind": "rail",
+    "name": "Swift High-Speed",
+    "speed": 315,
+    "year": 1995
+  },
+  {
+    "id": "tilting",
+    "kind": "rail",
+    "name": "Swallow Tilting Express",
+    "speed": 264,
+    "year": 2003
+  },
+  {
+    "id": "regionalemu",
+    "kind": "rail",
+    "name": "Swift Regional Electric",
+    "speed": 270,
+    "year": 2008
+  },
+  {
+    "id": "batteryrail",
+    "kind": "rail",
+    "name": "Finch Battery Railcar",
+    "speed": 210,
+    "year": 2021
+  },
+  {
+    "id": "hydrogen",
+    "kind": "rail",
+    "name": "Zephyr Hydrogen",
+    "speed": 240,
+    "year": 2022
+  },
+  {
+    "id": "efreight",
+    "kind": "rail",
+    "name": "Tempest Electric Freight",
+    "speed": 222,
+    "year": 2024
+  },
+  {
+    "id": "nightline",
+    "kind": "rail",
+    "name": "Swift Night Express",
+    "speed": 345,
+    "year": 2036
+  },
+  {
+    "id": "ferry",
+    "kind": "water",
+    "last_year": 1987,
+    "name": "Gull Ferry",
+    "speed": 69,
+    "successor": "catamaran",
+    "year": 1950
+  },
+  {
+    "id": "freighter",
+    "kind": "water",
+    "last_year": 1990,
+    "name": "Tern Freighter",
+    "speed": 60,
+    "successor": "container",
+    "year": 1950
+  },
+  {
+    "id": "tanker",
+    "kind": "water",
+    "name": "Petrel Tanker",
+    "speed": 63,
+    "year": 1950
+  },
+  {
+    "id": "launch",
+    "kind": "water",
+    "name": "Wren Harbour Launch",
+    "speed": 87,
+    "year": 1957
+  },
+  {
+    "id": "liner",
+    "kind": "water",
+    "name": "Majestic Liner",
+    "speed": 78,
+    "year": 1958
+  },
+  {
+    "id": "coaster",
+    "kind": "water",
+    "name": "Puffin Coaster",
+    "speed": 96,
+    "year": 1963
+  },
+  {
+    "id": "catamaran",
+    "kind": "water",
+    "last_year": 2037,
+    "name": "Twinfin Catamaran",
+    "speed": 99,
+    "successor": "efast",
+    "year": 1970
+  },
+  {
+    "id": "hydrofoil",
+    "kind": "water",
+    "last_year": 2011,
+    "name": "Skimmer Hydrofoil",
+    "speed": 138,
+    "successor": "wavepiercer",
+    "year": 1972
+  },
+  {
+    "id": "container",
+    "kind": "water",
+    "name": "Atlas Box Carrier",
+    "speed": 87,
+    "year": 1980
+  },
+  {
+    "id": "bulker",
+    "kind": "water",
+    "name": "Granite Bulk Carrier",
+    "speed": 78,
+    "year": 1992
+  },
+  {
+    "id": "wavepiercer",
+    "kind": "water",
+    "name": "Dart Wavepiercer",
+    "speed": 159,
+    "year": 1998
+  },
+  {
+    "id": "coldship",
+    "kind": "water",
+    "name": "Glacier Refrigerated Ship",
+    "speed": 132,
+    "year": 2005
+  },
+  {
+    "id": "feeder",
+    "kind": "water",
+    "name": "Tern Container Feeder",
+    "speed": 108,
+    "year": 2013
+  },
+  {
+    "id": "eferry",
+    "kind": "water",
+    "name": "Ripple Electric Ferry",
+    "speed": 117,
+    "year": 2020
+  },
+  {
+    "id": "ecoaster",
+    "kind": "water",
+    "name": "Ripple Cargo Ferry",
+    "speed": 105,
+    "year": 2027
+  },
+  {
+    "id": "efast",
+    "kind": "water",
+    "name": "Ripple Express",
+    "speed": 147,
+    "year": 2033
+  },
+  {
+    "id": "mailplane",
+    "kind": "air",
+    "last_year": 1992,
+    "name": "Petrel Mailplane",
+    "speed": 225,
+    "successor": "mailjet",
+    "year": 1950
+  },
+  {
+    "id": "prop",
+    "kind": "air",
+    "last_year": 1981,
+    "name": "Skylark Prop",
+    "speed": 255,
+    "successor": "turboprop",
+    "year": 1950
+  },
+  {
+    "id": "cargoprop",
+    "kind": "air",
+    "last_year": 2007,
+    "name": "Stork Cargo Prop",
+    "speed": 245,
+    "successor": "cargoplane",
+    "year": 1958
+  },
+  {
+    "id": "jet",
+    "kind": "air",
+    "last_year": 2000,
+    "name": "Albatross Jet",
+    "speed": 450,
+    "successor": "narrowbody",
+    "year": 1962
+  },
+  {
+    "id": "turboprop",
+    "kind": "air",
+    "last_year": 2015,
+    "name": "Kittiwake Turboprop",
+    "speed": 330,
+    "successor": "regional",
+    "year": 1968
+  },
+  {
+    "id": "cargoplane",
+    "kind": "air",
+    "last_year": 2017,
+    "name": "Pelican Freighter",
+    "speed": 390,
+    "successor": "parceljet",
+    "year": 1975
+  },
+  {
+    "id": "mailjet",
+    "kind": "air",
+    "name": "Kite Mail Jet",
+    "speed": 435,
+    "year": 1976
+  },
+  {
+    "id": "supersonic",
+    "kind": "air",
+    "name": "Arrow Supersonic",
+    "speed": 840,
+    "year": 1977
+  },
+  {
+    "id": "jumbo",
+    "kind": "air",
+    "last_year": 2013,
+    "name": "Condor Jumbo",
+    "speed": 510,
+    "successor": "superjumbo",
+    "year": 1978
+  },
+  {
+    "id": "widebody",
+    "kind": "air",
+    "name": "Osprey Widebody",
+    "speed": 495,
+    "year": 1984
+  },
+  {
+    "id": "narrowbody",
+    "kind": "air",
+    "name": "Falcon Narrowbody",
+    "speed": 465,
+    "year": 1989
+  },
+  {
+    "id": "regional",
+    "kind": "air",
+    "name": "Swift Regional Jet",
+    "speed": 480,
+    "year": 1996
+  },
+  {
+    "id": "parceljet",
+    "kind": "air",
+    "name": "Harrier Parcel Jet",
+    "speed": 453,
+    "year": 2000
+  },
+  {
+    "id": "superjumbo",
+    "kind": "air",
+    "name": "Leviathan Double-Deck",
+    "speed": 510,
+    "year": 2007
+  },
+  {
+    "id": "eplane",
+    "kind": "air",
+    "name": "Breeze Electric Commuter",
+    "speed": 285,
+    "year": 2030
+  },
+  {
+    "id": "h2liner",
+    "kind": "air",
+    "name": "Aurora H2 Airliner",
+    "speed": 480,
+    "year": 2038
+  }
+]
